@@ -5,14 +5,15 @@
   <id>https://weilisong.com/feed.xml</id>
   <link href="https://weilisong.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://weilisong.com/notes/" rel="alternate" type="text/html"/>
-  <updated>2026-10-20T00:00:00+08:00</updated>
+  <updated>2026-10-25T00:00:00+08:00</updated>
   <author>
     <name>宋伟力</name>
     <uri>https://weilisong.com/</uri>
   </author>
   <rights>© 2026 宋伟力</rights>
 
-  <entry><title>实盘三年，纪念一下</title><id>https://weilisong.com/notes/three-years-live-quant/</id><link href="https://weilisong.com/notes/three-years-live-quant/" rel="alternate" type="text/html"/><published>2026-10-20T00:00:00+08:00</published><updated>2026-10-20T00:00:00+08:00</updated><author><name>Weili Song</name></author><category term="实盘手记"/><summary>从自己搭服务器、硬上实盘，到重新看待规模，遇到同路人。三年，留个纪念。</summary></entry>
+  <entry><title>人生，一定要一直扩表吗？</title><id>https://weilisong.com/notes/life-and-the-balance-sheet/</id><link href="https://weilisong.com/notes/life-and-the-balance-sheet/" rel="alternate" type="text/html"/><published>2026-10-25T00:00:00+08:00</published><updated>2026-10-25T00:00:00+08:00</updated><author><name>Weili Song</name></author><category term="个人思考"/><summary>把账单交给 Codex 分析之后，我开始想：自己到底想最大化什么？</summary></entry>
+<entry><title>实盘三年，纪念一下</title><id>https://weilisong.com/notes/three-years-live-quant/</id><link href="https://weilisong.com/notes/three-years-live-quant/" rel="alternate" type="text/html"/><published>2026-10-20T00:00:00+08:00</published><updated>2026-10-20T00:00:00+08:00</updated><author><name>Weili Song</name></author><category term="实盘手记"/><summary>从自己搭服务器、硬上实盘，到重新看待规模，遇到同路人。三年，留个纪念。</summary></entry>
 <entry><title>我和 AI 搭了一个对话式个人发布系统</title><id>https://weilisong.com/notes/ai-social-media-amplifier/</id><link href="https://weilisong.com/notes/ai-social-media-amplifier/" rel="alternate" type="text/html"/><published>2026-10-11T00:00:00+08:00</published><updated>2026-10-11T00:00:00+08:00</updated><author><name>Weili Song</name></author><category term="AI 实践"/><summary>从这次真实对话出发，记录个人输出系统怎样整理观点、适配五个平台，准备中文与英文内容，并保留一次总确认。</summary></entry>
 <entry>
     <title>为什么我从个人量化转向主观交易 + LLM</title>
