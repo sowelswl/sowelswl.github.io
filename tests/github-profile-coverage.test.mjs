@@ -17,7 +17,7 @@ test("the homepage leads with capabilities and keeps identity secondary", async 
   assert.match(html, /AI 2\.0与RSI迭代/)
   assert.match(html, /宋伟力/)
   assert.doesNotMatch(html, /苏牙[^<。]*品牌|苏牙的主理人|宋伟力肖像/)
-  assert.match(html, /https:\/\/github\.com\/sowelswl\/suya-market-regime-ledger/)
+  assert.doesNotMatch(html, /https:\/\/github\.com\/sowelswl\/suya-market-regime-ledger/)
 })
 
 test("AI supports the method without becoming a competing homepage identity", async () => {

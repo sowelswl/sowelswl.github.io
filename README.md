@@ -10,7 +10,7 @@ The site helps a visitor understand three things quickly:
 
 1. How a solo, zero-to-one full-stack quantitative system was built from research through live execution.
 2. How AI 2.0, vibe coding, and RSI-style recursive iteration increase research throughput under human validation and risk governance.
-3. Where to inspect evidence, including the personal-account portfolio record, AlphaForge, and the [public timing ledger](https://github.com/sowelswl/suya-market-regime-ledger).
+3. Where to inspect evidence, including the personal-account portfolio record and AlphaForge.
 4. How qualified traders and researchers can begin a lightweight research exchange.
 
 The Chinese edition at `/` is the canonical, full homepage. The English edition at `/en/` is intentionally concise. Research exchange remains available at `/connect/research/`; the former private-research membership page at `/connect/private-research/` is closed and excluded from search indexing. Historical results are personal-account evidence, not investment advice, fundraising, managed-money solicitation, or a promise of future performance.
