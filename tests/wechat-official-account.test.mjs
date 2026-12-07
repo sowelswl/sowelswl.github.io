@@ -83,8 +83,9 @@ test("the Chinese homepage and archive promote the representative WeChat article
 
   for (const page of [chinese, archive]) {
     assert.match(page, new RegExp(articleUrl.replaceAll("/", "\\/")))
-    assert.match(page, new RegExp(articleTitle))
     assert.match(page, /微信公众号 · 苏牙说/)
   }
+  assert.match(archive, new RegExp(articleTitle))
+  assert.doesNotMatch(chinese, /零失准|少亏了10%/)
   assert.match(archive, /<span>03 篇<\/span>/)
 })

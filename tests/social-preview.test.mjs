@@ -19,8 +19,8 @@ function pngDimensions(buffer) {
 
 test("public pages publish complete large-card social metadata", async () => {
   const pages = [
-    ["index.html", "og-home.png", "量化研究与实盘记录", "?v=20260817-resume"],
-    ["en/index.html", "og-home.png", "Quantitative research and live performance record", "?v=20260817-resume"],
+    ["index.html", "og-home.png", "宋伟力的交易手记与实盘记录", "?v=20261208-journal"],
+    ["en/index.html", "og-home.png", "Weili Song’s trading journal and live portfolio", "?v=20261208-journal"],
     ["notes/index.html", "og-home.png", "宋伟力的文章与复盘", ""],
     ["notes/quant-to-discretionary/index.html", "og-quant-to-discretionary.png", "为什么我从个人量化转向主观交易加 LLM", ""],
     ["notes/ai-workflow/index.html", "og-ai-workflow.png", "从 GPT-3 Completion 到 Agentic Coding", ""]
@@ -50,6 +50,11 @@ test("editable SVG sources remain paired with every generated social preview", a
   for (const name of ["og-home.svg", "og-quant-to-discretionary.svg", "og-ai-workflow.svg"]) {
     const svg = (await read(`images/social/${name}`)).toString("utf8")
     assert.match(svg, /<svg[^>]*width="1200"[^>]*height="630"/)
-    assert.match(svg, /量化研究|AI 工作流|交易复盘/)
+    if (name === "og-home.svg") {
+      assert.match(svg, /小资金船小好掉头/)
+      assert.match(svg, /Weili Song/)
+    } else {
+      assert.match(svg, /AI 工作流|交易复盘/)
+    }
   }
 })

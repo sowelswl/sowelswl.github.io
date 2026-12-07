@@ -4,6 +4,7 @@
 
   const statsEndpoint = "https://www.suyainvestments.com/api/performance/stats?time_range=all"
   const dataEndpoint = "https://www.suyainvestments.com/api/data"
+  const chart = root.querySelector("[data-performance-chart]")
   const fields = {
     totalReturn: root.querySelector('[data-performance="total-return"]'),
     totalExcess: root.querySelector('[data-performance="total-excess"]'),
@@ -44,7 +45,7 @@
         year: "numeric",
       })
       fields.asOf.setAttribute("datetime", endDate)
-      if (fields.status) {
+      if (fields.status && chart?.dataset.status !== "fallback") {
         fields.status.textContent = ""
         fields.status.hidden = true
       }
@@ -60,7 +61,6 @@
       root.dataset.status = "fallback"
     })
 
-  const chart = root.querySelector("[data-performance-chart]")
   if (!chart) return
 
   const portfolioPath = root.querySelector('[data-chart-series="portfolio"]')
@@ -124,6 +124,13 @@
       const rawMax = Math.max(...values)
       const padding = Math.max((rawMax - rawMin) * 0.08, 0.02)
       const domain = { min: rawMin - padding, max: rawMax + padding }
+
+      const gridIntervals = 3
+      for (let index = 0; index <= gridIntervals; index += 1) {
+        const tick = root.querySelector(`[data-chart-tick="${index}"]`)
+        const value = domain.max - (index / gridIntervals) * (domain.max - domain.min)
+        if (tick) tick.textContent = value.toFixed(2)
+      }
 
       portfolioPath.setAttribute("d", createPath(sampled, "portfolio", domain))
       benchmarkPath.setAttribute("d", createPath(sampled, "benchmark", domain))

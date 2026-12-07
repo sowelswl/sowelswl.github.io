@@ -2,22 +2,13 @@
 
 ## Positioning
 
-Primary audience: professional investors, research collaborators, and quantitative or AI teams.
+Use Weili Song’s published writing as the source for the opening. The reading order is personal judgment, live portfolio, selected essays, then biography. Link the opening passage to its original article. Keep quantitative research papers and their source links in the biography.
 
-Core identity: **这是量化研究与实盘档案：展示全栈系统、选股与择时实盘，以及由人负责验证和风险治理的 AI 驱动策略迭代。**
-
-The homepage should answer four questions in order:
-
-1. **能力：**从数据、因子、模型、组合优化到交易的完整系统。
-2. **方法：**选股、择时与 AI 辅助策略迭代如何协同，并由人把关验证和风险。
-3. **证据：**论文、竞赛、工程能力与真实运行过的个人账户实盘档案。
-4. **下一步：**阅读完整实盘、查看研究，或开始一次专业交流。
-
-The site is a research and evidence archive with its maintainer identified secondarily, not an institution pretending to manage outside capital and not a stock-picking service. Avoid short-term calls, unsourced superiority claims, copied static return figures, and language that implies guaranteed future performance.
+The portfolio belongs to the author. Show observations from the live report with their date and benchmark. When data is unavailable, keep the complete report accessible.
 
 ## Editorial system
 
-The durable content layer lives under `/notes/`. The homepage shows only the two most useful current entries; the archive keeps the complete record. Each article has its own directory, canonical URL, publication date, author, related-note navigation, and a clear boundary between personal experience and investment advice.
+The durable content layer lives under `/notes/`. The homepage features a small selection. The archive keeps the complete record. Each article has its own directory, canonical URL, publication date, author, related-note navigation, and a clear boundary between personal experience and investment advice.
 
 Current foundation articles:
 
@@ -30,7 +21,7 @@ When a new article is published:
 2. Add the article to `/notes/index.html` with author, date, category, and a one-sentence thesis.
 3. Add an entry to `/feed.xml`, and move the feed-level `updated` value to the new publication time.
 4. Create a 1200×630 social card in `/images/social/`; retain the editable SVG and publish the matching PNG in Open Graph, Twitter, and Article metadata.
-5. Replace the less relevant homepage preview if the new article better explains current work; keep only two featured entries.
+5. Feature a new article when it gives readers a clearer view of the author’s thinking.
 6. Add the canonical route to `sitemap.xml` and use an article-specific campaign name on any live-report link.
 7. Verify the article at desktop and narrow widths before publishing.
 
@@ -88,7 +79,7 @@ Each channel should point back to one canonical article or the live portfolio re
 
 ## Conversion path
 
-Visitor → quantitative capabilities → research or experience → live performance report → methodology → email conversation.
+Readers can open the full report or the source essay directly from the homepage.
 
 Use one primary call to action per section. Prefer “查看实盘报告”, “阅读研究”, or “与我联系” over generic buttons such as “了解更多”. The homepage live-report links use the `personal_site` campaign so investment-site analytics can identify this referral path.
 

@@ -1,17 +1,8 @@
-# Quantitative Research & Live Record · 量化研究与实盘记录
+# Weili Song · 交易手记与实盘记录
 
-This repository powers [weilisong.com](https://weilisong.com/), a quantitative research and live-performance archive maintained by Weili Song.
+This repository powers [weilisong.com](https://weilisong.com/), Weili Song’s personal trading journal.
 
-网站以能力与可验证结果为主线：覆盖单人从零到一建设的全栈量化系统，已进入个人账户实盘的选股与择时模型，以及由 AI 2.0、Vibe Coding 和 RSI 式递归自我改进推动、由人负责验证和风险治理的策略研究迭代。
-
-## Website purpose
-
-The site helps a visitor understand three things quickly:
-
-1. How a solo, zero-to-one full-stack quantitative system was built from research through live execution.
-2. How AI 2.0, vibe coding, and RSI-style recursive iteration increase research throughput under human validation and risk governance.
-3. Where to inspect evidence, including the personal-account portfolio record and AlphaForge.
-4. How qualified traders and researchers can begin a lightweight research exchange.
+首页从一篇已经发表的交易手记开始，读者可以回到原文，也可以直接打开自营账户的实盘报告。文章归档收录交易、AI 与日常选择。量化研究经历和 AlphaForge 论文放在个人简介里。
 
 The Chinese edition at `/` is the canonical, full homepage. The English edition at `/en/` is intentionally concise. Research exchange remains available at `/connect/research/`; the former private-research membership page at `/connect/private-research/` is closed and excluded from search indexing. Historical results are personal-account evidence, not investment advice, fundraising, managed-money solicitation, or a promise of future performance.
 

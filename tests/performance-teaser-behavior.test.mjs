@@ -77,3 +77,31 @@ test("failed live summary leaves safe placeholders and records fallback state", 
   assert.equal(page.elements.get("[data-performance-status]").hidden, false)
   assert.match(page.elements.get("[data-performance-status]").textContent, /temporarily unavailable/i)
 })
+
+test("a late successful summary preserves the message for an unavailable chart", async () => {
+  const page = createPage("zh-CN")
+  const chart = { dataset: { status: "loading" } }
+  page.elements.set("[data-performance-chart]", chart)
+  let completeStats
+  const pendingStats = new Promise((resolve) => { completeStats = resolve })
+  const fetch = async (url) => url.includes("/api/data") ? { ok: false } : pendingStats
+
+  vm.runInNewContext(source, { Date, Error, Intl, document: page.document, fetch })
+  await settle()
+  assert.equal(chart.dataset.status, "fallback")
+  completeStats({
+    ok: true,
+    async json() {
+      return {
+        period: { end_date: "2026-08-05" },
+        returns: { formatted: { total: "12.34%" } },
+        excess_returns: { formatted: { total: "5.67%" } },
+        risk_metrics: { formatted: { max_drawdown: "8.90%" } },
+      }
+    },
+  })
+  await settle()
+  assert.equal(page.root.dataset.status, "live")
+  assert.equal(page.elements.get("[data-performance-status]").hidden, false)
+  assert.match(page.elements.get("[data-performance-status]").textContent, /完整报告/)
+})

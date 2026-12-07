@@ -1,31 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <defs>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" fill="none" stroke="#10201c" stroke-opacity="0.055" stroke-width="1"/>
-    </pattern>
-    <linearGradient id="forest" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b2520"/>
-      <stop offset="1" stop-color="#173b32"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="630" fill="#f3f0e8"/>
-  <rect width="1200" height="630" fill="url(#grid)"/>
-  <rect width="390" height="630" fill="url(#forest)"/>
-  <circle cx="88" cy="78" r="34" fill="#f3f0e8"/>
-  <text x="88" y="87" fill="#0b2520" font-family="STSong, Songti SC, serif" font-size="17" text-anchor="middle">研</text>
-  <text x="62" y="188" fill="#78ad96" font-family="Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="3">SYSTEMS &amp; EVIDENCE</text>
-  <text x="62" y="278" fill="#fffdf8" font-family="STSong, Songti SC, serif" font-size="72">量化研究</text>
-  <text x="62" y="344" fill="#b8cec5" font-family="STSong, Songti SC, serif" font-size="44">实盘记录</text>
-  <line x1="62" y1="428" x2="328" y2="428" stroke="#6ca38c" stroke-opacity="0.6"/>
-  <text x="62" y="473" fill="#a9beb5" font-family="Arial, sans-serif" font-size="19">FULL-STACK QUANT</text>
-  <text x="62" y="507" fill="#a9beb5" font-family="Arial, sans-serif" font-size="19">LIVE VALIDATION</text>
-  <text x="62" y="541" fill="#a9beb5" font-family="Arial, sans-serif" font-size="19">AI 2.0 ITERATION</text>
-
-  <text x="468" y="110" fill="#1f7258" font-family="Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="3">METHODS · SYSTEMS · EVIDENCE</text>
-  <text x="464" y="245" fill="#10201c" font-family="STSong, Songti SC, serif" font-size="66">从研究到系统</text>
-  <text x="464" y="343" fill="#10201c" font-family="STSong, Songti SC, serif" font-size="66">再到可验证结果</text>
-  <text x="468" y="421" fill="#4f5e56" font-family="Hiragino Sans GB, Arial, sans-serif" font-size="24">数据 · 因子 · 模型 · 组合 · 交易</text>
-  <line x1="468" y1="528" x2="1128" y2="528" stroke="#10201c" stroke-opacity="0.2"/>
-  <text x="468" y="572" fill="#10201c" font-family="Arial, sans-serif" font-size="17" font-weight="600">weilisong.com</text>
-  <text x="1128" y="572" fill="#68736d" font-family="Arial, sans-serif" font-size="14" text-anchor="end">RESEARCH RECORD</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">宋伟力 Weili Song · 交易手记与实盘记录</title>
+  <rect width="1200" height="630" fill="#fffdf8"/>
+  <g fill="#10201c" font-family="Songti SC, STSong, Georgia, serif">
+    <text x="72" y="92" font-size="38">宋伟力</text>
+    <text x="220" y="91" font-size="30">Weili Song</text>
+    <text x="66" y="329" font-size="94">小资金船小好掉头。</text>
+  </g>
+  <path d="M72 130H1128 M72 520H1128" stroke="#10201c" stroke-width="2"/>
+  <g fill="#536059" font-family="PingFang SC, sans-serif" font-size="25">
+    <text x="72" y="408">《实盘三年，纪念一下》</text>
+    <text x="72" y="574">交易手记与实盘记录</text>
+    <text x="1128" y="574" text-anchor="end">weilisong.com</text>
+  </g>
 </svg>

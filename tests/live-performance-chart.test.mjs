@@ -11,6 +11,9 @@ test("both homepages include an accessible live strategy-versus-benchmark chart"
     const html = await readFile(new URL(page, import.meta.url), "utf8")
 
     assert.match(html, /data-performance-chart/)
+    for (let tick = 0; tick < 4; tick += 1) {
+      assert.ok(html.includes(`data-chart-tick="${tick}"`), `missing value for grid line ${tick}`)
+    }
     assert.match(html, /data-chart-series="portfolio"/)
     assert.match(html, /data-chart-series="benchmark"/)
     assert.match(html, /role="img"/)
@@ -27,6 +30,11 @@ test("the teaser normalizes observed NAV data into distinct chart paths", async 
     })
   }
 
+  const tickLabels = Array.from({ length: 4 }, (_, index) => {
+    const label = { textContent: "" }
+    elements.set(`[data-chart-tick="${index}"]`, label)
+    return label
+  })
   const portfolioPath = { attributes: {}, setAttribute(name, value) { this.attributes[name] = value } }
   const benchmarkPath = { attributes: {}, setAttribute(name, value) { this.attributes[name] = value } }
   const chartStart = { textContent: "—", setAttribute() {} }
@@ -89,4 +97,5 @@ test("the teaser normalizes observed NAV data into distinct chart paths", async 
   assert.match(chartStart.textContent, /2026/)
   assert.match(chartEnd.textContent, /2026/)
   assert.equal(chart.dataset.status, "live")
+  assert.deepEqual(tickLabels.map((label) => label.textContent), ["1.23", "1.15", "1.06", "0.98"])
 })

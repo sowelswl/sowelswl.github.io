@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>量化研究与实盘记录</title>
-  <meta name="description" content="记录单人从零到一的全栈量化系统、选股与择时实盘，以及AI 2.0与RSI式策略迭代。">
-  <meta name="theme-color" content="#0b2520">
+  <title>宋伟力 Weili Song｜交易手记与实盘记录</title>
+  <meta name="description" content="我是宋伟力，用自己的账户做 A 股交易。这里有我的实盘记录，也有我对交易、规模和个人选择的想法。">
+  <meta name="theme-color" content="#fffdf8">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="量化研究与实盘记录">
-  <meta property="og:description" content="从数据、因子与模型，到组合优化、交易和持续验证。">
+  <meta property="og:title" content="宋伟力 Weili Song｜交易手记与实盘记录">
+  <meta property="og:description" content="我是宋伟力，用自己的账户做 A 股交易。这里有我的实盘记录，也有我对交易、规模和个人选择的想法。">
   <meta property="og:url" content="https://weilisong.com/">
-  <meta property="og:image" content="https://weilisong.com/images/social/og-home.png?v=20260817-resume">
+  <meta property="og:image" content="https://weilisong.com/images/social/og-home.png?v=20261208-journal">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="量化研究与实盘记录">
+  <meta property="og:image:alt" content="宋伟力的交易手记与实盘记录">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="量化研究与实盘记录">
-  <meta name="twitter:description" content="从数据、因子与模型，到组合优化、交易和持续验证。">
-  <meta name="twitter:image" content="https://weilisong.com/images/social/og-home.png?v=20260817-resume">
+  <meta name="twitter:title" content="宋伟力 Weili Song｜交易手记与实盘记录">
+  <meta name="twitter:description" content="我是宋伟力，用自己的账户做 A 股交易。这里有我的实盘记录，也有我对交易、规模和个人选择的想法。">
+  <meta name="twitter:image" content="https://weilisong.com/images/social/og-home.png?v=20261208-journal">
   <link rel="canonical" href="https://weilisong.com/">
   <link rel="alternate" hreflang="zh-CN" href="https://weilisong.com/">
   <link rel="alternate" hreflang="en" href="https://weilisong.com/en/">
@@ -27,231 +27,128 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/landing.css?v=20260817-identity">
-  <script src="/assets/js/performance-teaser.js?v=20260817-identity" defer></script>
+  <link rel="stylesheet" href="/assets/css/journal.css?v=20261208">
+  <script src="/assets/js/performance-teaser.js?v=20261208-journal" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": "量化研究与实盘记录",
+    "name": "宋伟力 Weili Song｜交易手记与实盘记录",
     "url": "https://weilisong.com/",
-    "description": "单人从零到一的全栈量化研究、选股与择时实盘、AI 2.0与RSI式策略迭代的公开记录。",
-    "author": { "@type": "Person", "name": "宋伟力", "alternateName": "Weili Song" }
+    "description": "我是宋伟力，用自己的账户做 A 股交易。这里有我的实盘记录，也有我对交易、规模和个人选择的想法。",
+    "author": {
+      "@type": "Person",
+      "name": "宋伟力",
+      "alternateName": "Weili Song"
+    }
   }
   </script>
 </head>
-<body>
+<body class="journal-page">
   <a class="skip-link" href="#main-content">跳到主要内容</a>
-
-  <header class="site-header">
-    <a class="wordmark" href="/" aria-label="量化研究与实盘记录首页">
-      <span class="wordmark-mark" aria-hidden="true">研</span>
-      <span>量化研究档案</span>
-    </a>
-    <nav class="primary-nav" aria-label="主要导航">
-      <a href="#profile">关于宋伟力</a>
-      <a href="#method">交易方法</a>
-      <a href="#performance">证据</a>
-      <a href="#suya-talk">苏牙说</a>
-      <a href="#notes">长期文章</a>
-      <a href="#contact">交流</a>
-    </nav>
-    <div class="header-actions">
-      <a class="language-link" href="/en/" lang="en" hreflang="en">English</a>
-      <a class="header-cta" href="#performance">查看实盘记录 <span aria-hidden="true">↗</span></a>
-    </div>
+  <header class="journal-header">
+    <a class="journal-name" href="/" aria-current="page"><span>宋伟力</span><span lang="en">Weili Song</span></a>
+    <nav aria-label="主要导航"><a href="#performance">实盘</a><a href="#notes">手记</a><a href="#profile">关于我</a><a class="edition" href="/en/" lang="en" hreflang="en">English</a></nav>
   </header>
 
-  <main id="main-content">
-    <section class="hero hero-personal section-shell" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> 独立研究记录 · 方法、系统与证据</p>
-        <h1 id="hero-title">量化研究与实盘记录<span class="hero-role">从研究到系统，再到可验证结果</span></h1>
-        <p class="hero-intro">围绕A股研究，记录从数据、因子与模型，到组合优化、交易执行和实盘验证的完整链路；公开内容只呈现能够解释、能够复核的结果。</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#method">查看研究方法</a>
-          <a class="button button-secondary" data-cta="hero-live-report" href="https://www.suyainvestments.com/?utm_source=weilisong.com&amp;utm_medium=referral&amp;utm_campaign=personal_site">查看实盘记录 <span aria-hidden="true">↗</span></a>
+  <main id="main-content" class="journal-main">
+    <section class="hero journal-hero" aria-labelledby="hero-title">
+      <div class="entry-copy">
+        <p class="entry-meta">实盘手记 <span aria-hidden="true">/</span> <time datetime="2026-10-20">2026 年 10 月 20 日</time></p>
+        <h1 id="hero-title">小资金船小好掉头。</h1>
+        <p class="entry-intro">2024 年初那次小微盘行情，我看到百亿私募也经历了很大的回撤。那次之后，我对规模的光环祛了魅。用自己的钱做交易，可以说清仓就清仓。</p>
+        <div class="entry-actions">
+          <a class="report-link" data-cta="hero-live-report" href="https://www.suyainvestments.com/?utm_source=weilisong.com&amp;utm_medium=referral&amp;utm_campaign=personal_site">看我的实盘 <span aria-hidden="true">↗</span></a>
+          <a class="reading-link" href="/notes/three-years-live-quant/" hreflang="zh-CN">读《实盘三年，纪念一下》 <span aria-hidden="true">→</span></a>
         </div>
-        <dl class="hero-facts hero-facts-personal">
-          <div><dt>研究链路</dt><dd>全栈量化系统</dd></div>
-          <div><dt>实盘能力</dt><dd>选股与择时实盘</dd></div>
-          <div><dt>迭代方向</dt><dd>AI 2.0与RSI迭代</dd></div>
-        </dl>
       </div>
-      <aside class="hero-capability-panel" aria-label="全栈量化研究链路">
-        <p>RESEARCH PIPELINE</p>
-        <h2>从数据到交易</h2>
-        <ol><li><span>01</span>数据与特征</li><li><span>02</span>因子与模型</li><li><span>03</span>组合与风险</li><li><span>04</span>交易与执行</li><li><span>05</span>实盘与复盘</li></ol>
-        <small>个人自营账户作为方法验证载体；历史结果不代表未来表现。</small>
+      <picture class="portrait-picture">
+        <source type="image/webp" srcset="/images/weilisong-portrait-640.webp 640w, /images/weilisong-portrait-960.webp 960w" sizes="(max-width: 760px) 72px, 232px">
+        <img src="/images/weilisong-portrait-960.webp" alt="宋伟力个人照片" width="960" height="1441" fetchpriority="high">
+      </picture>
+    </section>
+
+    <section id="performance" class="journal-section account" aria-labelledby="performance-title" data-component="performance-teaser">
+      <header class="section-line">
+        <h2 id="performance-title">我的实盘</h2>
+        <a class="reading-link" data-cta="performance-live-report" href="https://www.suyainvestments.com/?utm_source=weilisong.com&amp;utm_medium=referral&amp;utm_campaign=personal_site">完整实盘报告 <span aria-hidden="true">↗</span></a>
+      </header>
+      <p class="section-intro">这是我自己的 A 股账户，基准是中证500。
+        <span class="as-of">数据截至 <time data-performance="as-of">最新观测日</time></span></p>
+      <div class="account-layout">
+        <dl class="account-metrics">
+            <div><dt>成立以来时间加权收益</dt><dd data-performance="total-return">—</dd></div>
+            <div><dt>同期几何超额</dt><dd data-performance="total-excess">—</dd></div>
+            <div><dt>最大回撤</dt><dd data-performance="max-drawdown">—</dd></div>
+          </dl>
+        <div class="account-chart" data-performance-chart data-status="loading">
+          <div class="chart-figure">
+            <div class="plot-heading"><span>1 元的累计净值</span><div class="plot-key"><span>账户</span><span>中证500</span></div></div>
+            <div class="plot-area">
+              <div class="plot-scale" aria-hidden="true"><span data-chart-tick="0"></span><span data-chart-tick="1"></span><span data-chart-tick="2"></span><span data-chart-tick="3"></span></div>
+              <svg viewBox="0 0 1000 260" preserveAspectRatio="none" role="img" aria-labelledby="performance-chart-title performance-chart-desc">
+                <title id="performance-chart-title">实盘策略与中证500累计表现</title>
+                <desc id="performance-chart-desc">从首个观测日到最新观测日，单位净值的累计增长走势。</desc>
+                <g class="chart-grid" aria-hidden="true"><line x1="0" y1="20" x2="1000" y2="20"></line><line x1="0" y1="93" x2="1000" y2="93"></line><line x1="0" y1="167" x2="1000" y2="167"></line><line x1="0" y1="240" x2="1000" y2="240"></line></g>
+                <path class="chart-line chart-line-benchmark" data-chart-series="benchmark"></path>
+                <path class="chart-line chart-line-portfolio" data-chart-series="portfolio"></path>
+              </svg>
+            </div>
+            <div class="plot-dates"><time data-chart-date="start">首个观测日</time><time data-chart-date="end">最新观测日</time></div>
+          </div>
+          <p class="chart-missing">2026 年 10 月 20 日留存的实盘图表见 <a href="/notes/three-years-live-quant/" hreflang="zh-CN">《实盘三年，纪念一下》</a>。</p>
+        </div>
+      </div>
+      <p class="account-status" data-performance-status role="status" hidden></p>
+      <noscript><p>完整实盘报告中可以查看账户净值和回撤。</p></noscript>
+    </section>
+
+    <section id="notes" class="journal-section" aria-labelledby="notes-title">
+      <header class="section-line">
+        <h2 id="notes-title">手记选读</h2>
+        <a class="reading-link" href="/notes/" hreflang="zh-CN">全部文章 <span aria-hidden="true">→</span></a>
+      </header>
+      <div class="journal-entries">
+        <article class="journal-entry">
+          <time datetime="2026-10-25">2026.10.25</time>
+          <div><h3><a href="/notes/life-and-the-balance-sheet/">人生，一定要一直扩表吗？</a></h3><p>整理完自己的账单，我开始想，自己到底想最大化什么？</p></div>
+        </article>
+        <article id="method" class="journal-entry">
+          <time datetime="2026-08-06">2026.08.06</time>
+          <div><h3><a href="/notes/quant-to-discretionary/">为什么我从个人量化转向主观交易 + LLM</a></h3><p>2025 年末，我把更多精力转到主观交易上。下单前写清假设、限制仓位，这些习惯留了下来。</p></div>
+        </article>
+        <article class="journal-entry">
+          <time datetime="2026-08-06">2026.08.06</time>
+          <div><h3><a href="/notes/ai-workflow/">从 GPT-3 Completion 到 Agentic Coding</a></h3><p>从最早试 GPT-3，到用 Claude Code 和 Codex 写程序，我回头看了看这几年的用法。</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="profile" class="journal-section journal-bio" aria-labelledby="profile-title">
+      <h2 id="profile-title">关于我</h2>
+      <div><p>我是宋伟力，曾在量化私募做策略研究。2023 年，我自己搭服务器，10 月开始用自己的账户跑策略。</p><p>我是湖南大学管理科学与工程博士研究生，澳大利亚国立大学统计学硕士。</p><p>我也是 <a href="https://ojs.aaai.org/index.php/AAAI/article/view/33365">AlphaForge</a> 的共同作者（第二作者）。这篇论文讨论怎样挖掘和组合公式化因子，发表于 AAAI 2025。 <a href="https://arxiv.org/abs/2406.18394">arXiv <span aria-hidden="true">↗</span></a></p></div>
+    </section>
+
+    <section id="contact" class="journal-section journal-contact" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">联系我</h2>
+        <p>想聊交易或研究，欢迎给我写信。</p>
+        <a class="email-link" href="mailto:weilisong@hnu.edu.cn">weilisong@hnu.edu.cn</a>
+        <div class="profile-links"><a href="/connect/research/">投研交流</a><a href="https://github.com/sowelswl">GitHub</a><a href="https://www.linkedin.com/in/weili-song-414a43288">LinkedIn</a></div>
+      </div>
+      <aside id="suya-talk" class="journal-wechat" data-channel="wechat-official-account" aria-label="微信公众号 · 苏牙说">
+        <img src="/images/wechat-suyashuo-qr.png" alt="微信公众号苏牙说二维码" width="430" height="430" loading="lazy">
+        <div><h3>微信公众号：苏牙说 · dasuyatalk</h3>
+          <p>我的盘前市场笔记。扫码或在微信内搜索 dasuyatalk。</p>
+          <a href="https://mp.weixin.qq.com/s/c45VdLSXmSYlyz7NHEo8Fw">读 24 篇盘前笔记的回顾 <span aria-hidden="true">↗</span></a></div>
       </aside>
-    </section>
-
-    <section id="profile" class="profile section-shell" aria-labelledby="profile-title">
-      <div class="section-heading section-heading-row">
-        <div>
-          <p class="eyebrow">01 — 关于宋伟力</p>
-          <h2 id="profile-title">先知道是谁，<br>再看成果。</h2>
-        </div>
-        <p>本站由宋伟力维护。个人身份用于说明研究来源与责任主体；能力、方法和可验证证据仍是内容主线。</p>
-      </div>
-      <div class="profile-layout profile-layout-compact">
-        <div class="profile-story">
-          <p class="profile-lead">我是宋伟力，湖南大学管理科学与工程博士研究生、澳大利亚国立大学统计学硕士，研究方向为量化金融与金融风险管理；曾在量化私募从事策略研究。</p>
-          <p>我是AAAI 2025论文AlphaForge共同作者（作者列表第2位），参与公式化Alpha因子挖掘与动态组合研究。</p>
-          <p>2024年后，我将工作重心转向个人量化研究与实盘，单人从零到一完成数据层、因子层、模型层、组合优化、风险、交易、监控与归因的全栈建设。</p>
-          <p>研究同时覆盖横截面选股、时序与主观择时：结合时序模型、市场状态、量价结构与风险偏好进行交叉验证，择时模型已经进入个人自营账户实盘，用于管理风险暴露。</p>
-          <p>以AI 2.0与Vibe Coding推进RSI式递归自我改进：让LLM与AI Agent辅助拆解需求、生成代码、测试调试、归因诊断与设计下一轮实验；核心组件独立验证，最终由人负责独立验证、风险治理、上线审批。</p>
-        </div>
-        <aside class="profile-identity" aria-label="宋伟力个人介绍">
-          <div class="profile-portrait">
-            <div class="portrait-frame">
-              <picture class="portrait-picture">
-                <source type="image/webp" srcset="/images/weilisong-portrait-640.webp 640w, /images/weilisong-portrait-960.webp 960w" sizes="(max-width: 760px) 86vw, 360px">
-                <img src="/images/weilisong-portrait-960.webp" alt="宋伟力个人照片" width="960" height="1441" loading="lazy">
-              </picture>
-              <div class="portrait-caption"><span>Weili Song</span><span>宋伟力</span></div>
-            </div>
-          </div>
-          <dl class="brand-map" aria-label="宋伟力的背景与研究结构">
-            <div><dt>学术训练</dt><dd>管理科学与工程博士研究生 · 统计学硕士</dd></div>
-            <div><dt>研究证据</dt><dd>AlphaForge共同作者 · AAAI 2025</dd></div>
-            <div><dt>当前实践</dt><dd>全栈量化、选股与择时实盘、AI 2.0迭代</dd></div>
-          </dl>
-        </aside>
-      </div>
-    </section>
-
-    <section id="method" class="research section-shell method" aria-labelledby="method-title">
-      <div class="section-heading section-heading-row">
-        <div>
-          <p class="eyebrow">02 — 研究方法</p>
-          <h2 id="method-title">把研究问题，<br>变成可验证系统。</h2>
-        </div>
-        <p>完整链路覆盖数据、因子、模型、组合优化和交易；所有改进都需要经过样本外检验、风险审查与受控实盘。</p>
-      </div>
-      <ol class="method-grid">
-        <li><span>01</span><h3>全栈量化系统</h3><p>单人从数据采集与治理、因子和模型，到组合优化、风险、交易执行、监控与归因，保持研究和生产口径一致。</p></li>
-        <li><span>02</span><h3>选股、时序与主观择时</h3><p>用选股模型处理横截面预测，并以时序模型、市场状态、量价结构和主观判断交叉验证择时与风险暴露。</p></li>
-        <li><span>03</span><h3>AI 2.0与RSI迭代</h3><p>通过Vibe Coding与AI Agent串联假设、代码、回测、归因诊断和下一轮实验，由人负责独立验证、风险治理、上线审批。</p></li>
-      </ol>
-      <div class="method-note">
-        <span>研究边界</span>
-        <p>RSI式递归自我改进仍处于工程化探索；AI提高研究效率，但不替代数据治理、样本外检验、仓位约束以及对最终结果的责任。</p>
-      </div>
-    </section>
-
-    <section id="performance" class="performance section-shell" aria-labelledby="performance-title" data-component="performance-teaser">
-      <div class="section-heading section-heading-row">
-        <div>
-          <p class="eyebrow">04 — 可验证证据</p>
-          <h2 id="performance-title">先看记录，<br>再判断方法。</h2>
-        </div>
-        <p>苏牙投资记录完整自营组合的历史表现。这里只展示关键摘要，完整净值、基准、回撤和方法说明可在独立报告中核对。</p>
-      </div>
-      <div class="evidence-layout">
-        <div class="report-card report-card-compact">
-          <div class="report-card-topline">
-            <div><span class="live-pill"><span class="status-dot" aria-hidden="true"></span> 动态记录</span><p>苏牙投资</p></div>
-            <span>数据截至 <time data-performance="as-of">最新观测日</time></span>
-          </div>
-          <dl class="report-methods">
-            <div><dt>成立以来收益</dt><dd data-performance="total-return">—</dd><small>时间加权收益</small></div>
-            <div><dt>同期几何超额</dt><dd data-performance="total-excess">—</dd><small>相对中证500</small></div>
-            <div><dt>最大回撤</dt><dd data-performance="max-drawdown">—</dd><small>峰值至谷底</small></div>
-          </dl>
-          <div class="report-chart report-chart-compact" data-performance-chart data-status="loading">
-            <div class="report-chart-header">
-              <p>1.00 元的累计增长</p>
-              <div class="chart-legend" aria-hidden="true"><span><i class="legend-line legend-line-portfolio"></i> 策略</span><span><i class="legend-line legend-line-benchmark"></i> 中证500</span></div>
-            </div>
-            <svg viewBox="0 0 1000 260" preserveAspectRatio="none" role="img" aria-labelledby="performance-chart-title performance-chart-desc">
-              <title id="performance-chart-title">实盘策略与中证500累计表现</title>
-              <desc id="performance-chart-desc">从首个观测日到最新观测日，单位净值的累计增长走势。</desc>
-              <g class="chart-grid" aria-hidden="true"><line x1="0" y1="20" x2="1000" y2="20"></line><line x1="0" y1="93" x2="1000" y2="93"></line><line x1="0" y1="167" x2="1000" y2="167"></line><line x1="0" y1="240" x2="1000" y2="240"></line></g>
-              <path class="chart-line chart-line-benchmark" data-chart-series="benchmark"></path>
-              <path class="chart-line chart-line-portfolio" data-chart-series="portfolio"></path>
-            </svg>
-            <div class="report-chart-dates"><time data-chart-date="start">首个观测日</time><time data-chart-date="end">最新观测日</time></div>
-          </div>
-          <p class="performance-status" data-performance-status role="status" hidden></p>
-          <div class="report-card-footer">
-            <p>个人自营研究与历史记录，不募集资金，不代客理财，也不代表或保证未来表现。</p>
-            <a data-cta="performance-live-report" href="https://www.suyainvestments.com/?utm_source=weilisong.com&amp;utm_medium=referral&amp;utm_campaign=personal_site">查看完整报告 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-        <article class="evidence-card">
-          <p class="research-kicker">研究证据 · AAAI 2025</p>
-          <h3>AlphaForge</h3>
-          <p>作为共同作者（作者列表第2位），参与公式化 Alpha 因子挖掘与动态组合研究。</p>
-          <div class="research-links">
-            <a href="https://ojs.aaai.org/index.php/AAAI/article/view/33365">AAAI 正式发表 <span aria-hidden="true">↗</span></a>
-            <a href="https://arxiv.org/abs/2406.18394">arXiv <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="suya-talk" class="suya-talk section-shell" aria-labelledby="suya-talk-title">
-      <div class="suya-talk-layout">
-        <div class="suya-talk-copy">
-          <p class="eyebrow">05 — 苏牙说</p>
-          <h2 id="suya-talk-title">每天盘前，<br>把主观判断写下来。</h2>
-          <p><strong>微信公众号 · 苏牙说</strong>是我的公开内容入口。每个交易日前，我会发布一篇独立的主观市场分析，说明当天最值得关注的结构、风险与可能的应对方向。</p>
-          <p class="suya-talk-boundary">它与量化择时信号相互独立：公众号负责公开观点，择时系统负责市场状态和风险暴露。</p>
-          <p class="suya-talk-example">代表文章：大跌全部提前预警，24篇零失准——跟读这个小众盘前系列，你可能已经少亏了10%以上</p>
-          <a class="button button-primary" href="https://mp.weixin.qq.com/s/c45VdLSXmSYlyz7NHEo8Fw" target="_blank" rel="noopener noreferrer">阅读代表文章 <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="wechat-channel wechat-channel-featured" data-channel="wechat-official-account" role="note" aria-label="微信公众号苏牙说，微信内搜索 dasuyatalk">
-          <img class="wechat-channel-qr" src="/images/wechat-suyashuo-qr.png" alt="微信公众号苏牙说二维码" width="430" height="430" loading="lazy">
-          <div class="wechat-channel-copy">
-            <span class="wechat-channel-label">微信公众号</span>
-            <strong>苏牙说</strong>
-            <span class="wechat-channel-instruction">微信扫码关注，或在微信内搜索 dasuyatalk</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="notes" class="notes section-shell" aria-labelledby="notes-title">
-      <div class="section-heading section-heading-row">
-        <div><p class="eyebrow">06 — 长期文章</p><h2 id="notes-title">日常判断留在微信，<br>方法论沉淀在这里。</h2></div>
-        <div class="notes-heading-copy"><p>这里保留更长期有效的研究转型、交易方法和AI工作流；每日盘前观点以“苏牙说”为首发入口。</p><a class="text-link" href="/notes/">查看全部文章 <span aria-hidden="true">↗</span></a></div>
-      </div>
-      <div class="notes-grid notes-grid-compact">
-        <article class="note-card note-card-featured">
-          <div class="note-card-meta"><span>交易方法</span><time datetime="2026-08-06">2026.08.06</time></div>
-          <div><h3><a href="/notes/quant-to-discretionary/">为什么我从个人量化走向量化与主观结合</a></h3><p>不是放弃量化，而是重新安排方向发现、系统检验、策略组合与风险判断各自承担的角色。</p></div>
-          <a class="note-card-link" href="/notes/quant-to-discretionary/">阅读全文 <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="note-card">
-          <div class="note-card-meta"><span>AI 工作流</span><time datetime="2026-08-06">2026.08.06</time></div>
-          <div><h3><a href="/notes/ai-workflow/">AI 如何进入真实研究工作流</a></h3><p>从信息处理、研究自动化到复盘，AI提升效率，但不替代交易责任。</p></div>
-          <a class="note-card-link" href="/notes/ai-workflow/">阅读全文 <span aria-hidden="true">↗</span></a>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="contact section-shell" aria-labelledby="contact-title">
-      <p class="eyebrow">07 — 交流与联系</p>
-      <div class="contact-layout">
-        <h2 id="contact-title">寻找能持续交换方法、信号与研究的人。</h2>
-        <div class="contact-copy">
-          <p>我希望认识有真实交易或研究经验、愿意进行浅合作与持续交流的人。</p>
-          <div class="connection-grid">
-            <a class="connection-card" href="/connect/research/"><span>开放交流</span><strong>开始投研交流</strong><small>方法、信号、量化与AI研究交流</small></a>
-          </div>
-          <div class="about-links contact-links" aria-label="联系方式与社交平台">
-            <a href="mailto:weilisong@hnu.edu.cn">weilisong@hnu.edu.cn</a>
-            <span>公众号：苏牙说 · dasuyatalk</span>
-            <a href="https://github.com/sowelswl">GitHub</a><a href="https://www.linkedin.com/in/weili-song-414a43288">LinkedIn</a>
-          </div>
-        </div>
-      </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div><a class="wordmark wordmark-footer" href="/" aria-label="量化研究与实盘记录首页"><span class="wordmark-mark" aria-hidden="true">研</span><span>量化研究档案</span></a><p>研究提出问题，系统检验答案。</p></div>
-    <div class="footer-note"><p>本站展示个人自营研究与历史记录，不构成投资建议，不募集资金，不代客理财，也不代表或保证未来表现。</p><p>研究记录 · 宋伟力</p></div>
+  <footer class="journal-footer">
+    <span>Weili Song</span>
+    <p>个人自营研究与历史记录，不构成投资建议，不募集资金，不代客理财。历史表现不代表未来。</p>
+    <a href="/feed.xml">订阅文章</a>
   </footer>
 </body>
 </html>

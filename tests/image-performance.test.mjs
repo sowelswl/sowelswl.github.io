@@ -4,22 +4,18 @@ import test from "node:test"
 
 const root = new URL("../", import.meta.url)
 
-test("both homepages keep the capability-led hero and restore the portrait inside the about section", async () => {
-  for (const page of ["index.html", "en/index.html"]) {
-    const html = await readFile(new URL(page, root), "utf8")
+test("both openings use the author's responsive portrait without delaying the first screen", async () => {
+  for (const path of ["index.html", "en/index.html"]) {
+    const html = await readFile(new URL(path, root), "utf8")
     const hero = html.match(/<section class="hero[\s\S]*?<\/section>/)?.[0] ?? ""
-    const profile = html.match(/<section id="profile"[\s\S]*?<\/section>/)?.[0] ?? ""
-
-    assert.match(hero, /class="hero-capability-panel"/)
-    assert.doesNotMatch(hero, /portrait-picture|weilisong-portrait|\/images\/weilisong\.jpg/)
-    assert.match(profile, /class="profile-portrait"/)
-    assert.match(profile, /weilisong-portrait-640\.webp 640w/)
-    assert.match(profile, /weilisong-portrait-960\.webp 960w/)
-    assert.match(profile, /width="960" height="1441"/)
+    assert.match(hero, /weilisong-portrait-640\.webp 640w/)
+    assert.match(hero, /weilisong-portrait-960\.webp 960w/)
+    assert.match(hero, /sizes="[^"]+"/)
+    assert.match(hero, /width="960" height="1441"/)
+    assert.match(hero, /alt="(?:宋伟力个人照片|Portrait of Weili Song)"/)
+    assert.doesNotMatch(hero, /loading="lazy"|hero-capability-panel/)
+    assert.equal((html.match(/class="portrait-picture"/g) ?? []).length, 1)
   }
-
-  const css = await readFile(new URL("assets/css/landing.css", root), "utf8")
-  assert.match(css, /@media \(max-width: 760px\)[\s\S]*\.profile-identity\s*\{[^}]*order:\s*-1/s)
 })
 
 test("responsive WebP portraits stay within the homepage performance budget", async () => {

@@ -8,21 +8,21 @@ async function read(path) {
   return readFile(new URL(path, root), "utf8")
 }
 
-test("the homepage leads with capabilities and keeps identity secondary", async () => {
+test("the site and its structured metadata identify the author and the personal trading record", async () => {
   const html = await read("index.html")
-
-  assert.match(html, /量化研究与实盘记录/)
-  assert.match(html, /全栈量化系统/)
-  assert.match(html, /选股与择时实盘/)
-  assert.match(html, /AI 2\.0与RSI迭代/)
-  assert.match(html, /宋伟力/)
-  assert.doesNotMatch(html, /苏牙[^<。]*品牌|苏牙的主理人|宋伟力肖像/)
-  assert.doesNotMatch(html, /https:\/\/github\.com\/sowelswl\/suya-market-regime-ledger/)
+  const metadata = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])
+  assert.match(html, /<title>[^<]*宋伟力[^<]*实盘[^<]*<\/title>/)
+  assert.match(metadata.name, /宋伟力/)
+  assert.equal(metadata.author.name, "宋伟力")
+  assert.equal(metadata.author.alternateName, "Weili Song")
+  assert.match(html, /<header[^>]*>[\s\S]*?Weili Song[\s\S]*?<\/header>/)
+  assert.doesNotMatch(html, /苏牙的主理人|https:\/\/github\.com\/sowelswl\/suya-market-regime-ledger/)
 })
 
-test("AI supports the method without becoming a competing homepage identity", async () => {
+test("AI remains a reading topic with a source of its own", async () => {
   const html = await read("index.html")
-
-  assert.match(html, /AI[^。<]*研究|LLM[^。<]*研究/)
-  assert.doesNotMatch(html, /id="ai-workflow"|智能的溢出|GPT-3 Completion/)
+  const hero = html.match(/<section class="hero[\s\S]*?<\/section>/)?.[0] ?? ""
+  assert.match(html, /href="\/notes\/ai-workflow\/"/)
+  assert.doesNotMatch(hero, /AI 2\.0|RSI|GPT-3 Completion|智能的溢出/)
+  assert.doesNotMatch(html, /id="ai-workflow"/)
 })

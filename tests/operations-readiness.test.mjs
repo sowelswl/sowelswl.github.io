@@ -8,7 +8,7 @@ async function read(path) {
   return readFile(new URL(path, root), "utf8")
 }
 
-test("repository guidance matches the capability-led positioning", async () => {
+test("editorial guidance puts the personal journal and live portfolio before the biography", async () => {
   const [readme, operations, benchmarks] = await Promise.all([
     read("README.md"),
     read("CONTENT_OPERATIONS.md"),
@@ -21,9 +21,9 @@ test("repository guidance matches the capability-led positioning", async () => {
     assert.doesNotMatch(source, /21\.90%|2\.398|Quantitative research, tested in live markets/)
   }
 
-  assert.match(readme, /全栈量化系统/)
-  assert.match(readme, /选股与择时模型/)
-  assert.match(operations, /能力：|quantitative capabilities/i)
+  assert.match(readme, /交易手记/)
+  assert.match(readme, /实盘/)
+  assert.match(operations, /personal judgment.*live portfolio.*biography/i)
   assert.doesNotMatch(operations, /Visitor → personal profile/)
   assert.match(operations, /月度复盘|monthly/i)
   assert.match(operations, /季度研究|quarterly/i)
@@ -37,8 +37,8 @@ test("current positioning invites peer exchange without employment framing", asy
     read("CONTENT_OPERATIONS.md"),
   ])
 
-  assert.match(chinese, /有真实交易或研究经验、愿意进行浅合作与持续交流的人/)
-  assert.match(english, /lightweight, sustained exchange with traders and researchers/)
+  assert.match(chinese, /交易或研究[^。]*写信/)
+  assert.match(english, /trading notes or discuss a research question/i)
   assert.doesNotMatch(chinese, /不寻求工作|工作机会|求职/)
   assert.doesNotMatch(english, /seeking employment|job opportunit|recruit/i)
   assert.doesNotMatch(research, /求职|工作机会/)
