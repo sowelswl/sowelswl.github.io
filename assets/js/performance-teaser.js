@@ -5,6 +5,8 @@
   const statsEndpoint = "https://www.suyainvestments.com/api/performance/stats?time_range=all"
   const dataEndpoint = "https://www.suyainvestments.com/api/data"
   const chart = root.querySelector("[data-performance-chart]")
+  root.dataset.status = "loading"
+  if (chart) chart.dataset.status = "loading"
   const fields = {
     totalReturn: root.querySelector('[data-performance="total-return"]'),
     totalExcess: root.querySelector('[data-performance="total-excess"]'),
@@ -110,7 +112,11 @@
         ))
         .sort((left, right) => left.date.localeCompare(right.date))
 
-      if (observations.length < 2) throw new Error("Performance history incomplete")
+      if (observations.length < 2) {
+        if (observations.length !== data.length) throw new Error("Performance history incomplete")
+        chart.dataset.status = "empty"
+        return
+      }
 
       const first = observations[0]
       const normalized = observations.map((row) => ({

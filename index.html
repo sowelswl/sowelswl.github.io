@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>宋伟力 Weili Song｜交易手记与实盘记录</title>
   <meta name="description" content="我是宋伟力，用自己的账户做 A 股交易。这里有我的实盘记录，也有我对交易、规模和个人选择的想法。">
-  <meta name="theme-color" content="#fffdf8">
+  <meta name="theme-color" content="#faf9f6">
   <meta property="og:type" content="website">
   <meta property="og:title" content="宋伟力 Weili Song｜交易手记与实盘记录">
   <meta property="og:description" content="我是宋伟力，用自己的账户做 A 股交易。这里有我的实盘记录，也有我对交易、规模和个人选择的想法。">
@@ -22,12 +22,9 @@
   <link rel="alternate" hreflang="zh-CN" href="https://weilisong.com/">
   <link rel="alternate" hreflang="en" href="https://weilisong.com/en/">
   <link rel="alternate" type="application/atom+xml" title="宋伟力的文章与复盘" href="https://weilisong.com/feed.xml">
-  <link rel="icon" href="/images/fav.ico">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="/images/weili-mark.svg">
   <link rel="stylesheet" href="/assets/css/landing.css?v=20260817-identity">
-  <link rel="stylesheet" href="/assets/css/journal.css?v=20261208">
+  <link rel="stylesheet" href="/assets/css/journal.css?v=20261208-folio">
   <script src="/assets/js/performance-teaser.js?v=20261208-journal" defer></script>
   <script type="application/ld+json">
   {
@@ -43,35 +40,40 @@
     }
   }
   </script>
+  <script src="/assets/js/journal.js?v=20261208-folio" defer></script>
 </head>
 <body class="journal-page">
   <a class="skip-link" href="#main-content">跳到主要内容</a>
   <header class="journal-header">
-    <a class="journal-name" href="/" aria-current="page"><span>宋伟力</span><span lang="en">Weili Song</span></a>
-    <nav aria-label="主要导航"><a href="#performance">实盘</a><a href="#notes">手记</a><a href="#profile">关于我</a><a class="edition" href="/en/" lang="en" hreflang="en">English</a></nav>
+    <a class="journal-name" href="/" aria-current="page"><span class="wordmark-mark" aria-hidden="true">WS</span><span>宋伟力</span></a>
+    <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="打开导航菜单" data-close-label="关闭导航菜单" hidden><span></span><span></span></button>
+    <nav id="site-menu" aria-label="主要导航"><a href="#performance">实盘</a><a href="#notes">手记</a><a href="#profile">关于我</a><a class="edition" href="/en/" lang="en" hreflang="en">English</a></nav>
   </header>
 
   <main id="main-content" class="journal-main">
     <section class="hero journal-hero" aria-labelledby="hero-title">
       <div class="entry-copy">
         <p class="entry-meta">实盘手记 <span aria-hidden="true">/</span> <time datetime="2026-10-20">2026 年 10 月 20 日</time></p>
-        <h1 id="hero-title">小资金船小好掉头。</h1>
+        <h1 id="hero-title" data-wrap-before="船小好掉头。">小资金船小好掉头。</h1>
         <p class="entry-intro">2024 年初那次小微盘行情，我看到百亿私募也经历了很大的回撤。那次之后，我对规模的光环祛了魅。用自己的钱做交易，可以说清仓就清仓。</p>
         <div class="entry-actions">
-          <a class="report-link" data-cta="hero-live-report" href="https://www.suyainvestments.com/?utm_source=weilisong.com&amp;utm_medium=referral&amp;utm_campaign=personal_site">看我的实盘 <span aria-hidden="true">↗</span></a>
-          <a class="reading-link" href="/notes/three-years-live-quant/" hreflang="zh-CN">读《实盘三年，纪念一下》 <span aria-hidden="true">→</span></a>
+          <a class="report-link" data-cta="hero-live-report" href="https://www.suyainvestments.com/?utm_source=weilisong.com&amp;utm_medium=referral&amp;utm_campaign=personal_site">看我的实盘 <span class="icon arrow-up-right" aria-hidden="true"></span></a>
+          <a class="reading-link" href="/notes/three-years-live-quant/" hreflang="zh-CN">读《实盘三年，纪念一下》 <span class="icon arrow-right" aria-hidden="true"></span></a>
         </div>
       </div>
-      <picture class="portrait-picture">
-        <source type="image/webp" srcset="/images/weilisong-portrait-640.webp 640w, /images/weilisong-portrait-960.webp 960w" sizes="(max-width: 760px) 72px, 232px">
+      <figure class="portrait-print">
+        <picture class="portrait-picture">
+        <source type="image/webp" srcset="/images/weilisong-portrait-640.webp 640w, /images/weilisong-portrait-960.webp 960w" sizes="(max-width: 760px) min(80vw, 320px), (max-width: 1000px) 33vw, 384px">
         <img src="/images/weilisong-portrait-960.webp" alt="宋伟力个人照片" width="960" height="1441" fetchpriority="high">
       </picture>
+        <figcaption><span>宋伟力 · Weili Song</span><span>实盘始于 <time datetime="2023-10">2023.10</time></span></figcaption>
+      </figure>
     </section>
 
-    <section id="performance" class="journal-section account" aria-labelledby="performance-title" data-component="performance-teaser">
+    <section id="performance" class="journal-section account" aria-labelledby="performance-title" data-component="performance-teaser" data-status="idle" data-reveal>
       <header class="section-line">
         <h2 id="performance-title">我的实盘</h2>
-        <a class="reading-link" data-cta="performance-live-report" href="https://www.suyainvestments.com/?utm_source=weilisong.com&amp;utm_medium=referral&amp;utm_campaign=personal_site">完整实盘报告 <span aria-hidden="true">↗</span></a>
+        <a class="reading-link" data-cta="performance-live-report" href="https://www.suyainvestments.com/?utm_source=weilisong.com&amp;utm_medium=referral&amp;utm_campaign=personal_site">完整实盘报告 <span class="icon arrow-up-right" aria-hidden="true"></span></a>
       </header>
       <p class="section-intro">这是我自己的 A 股账户，基准是中证500。
         <span class="as-of">数据截至 <time data-performance="as-of">最新观测日</time></span></p>
@@ -81,7 +83,7 @@
             <div><dt>同期几何超额</dt><dd data-performance="total-excess">—</dd></div>
             <div><dt>最大回撤</dt><dd data-performance="max-drawdown">—</dd></div>
           </dl>
-        <div class="account-chart" data-performance-chart data-status="loading">
+        <div class="account-chart" data-performance-chart data-status="idle">
           <div class="chart-figure">
             <div class="plot-heading"><span>1 元的累计净值</span><div class="plot-key"><span>账户</span><span>中证500</span></div></div>
             <div class="plot-area">
@@ -96,6 +98,7 @@
             </div>
             <div class="plot-dates"><time data-chart-date="start">首个观测日</time><time data-chart-date="end">最新观测日</time></div>
           </div>
+          <p class="chart-empty">这张图需要至少两个交易日的观测值。你可以先读<a href="/notes/three-years-live-quant/">《实盘三年，纪念一下》</a>里的账户复盘。</p>
           <p class="chart-missing">2026 年 10 月 20 日留存的实盘图表见 <a href="/notes/three-years-live-quant/" hreflang="zh-CN">《实盘三年，纪念一下》</a>。</p>
         </div>
       </div>
@@ -103,10 +106,19 @@
       <noscript><p>完整实盘报告中可以查看账户净值和回撤。</p></noscript>
     </section>
 
-    <section id="notes" class="journal-section" aria-labelledby="notes-title">
+    <section class="reflection" aria-label="我的手记摘录">
+      <div class="quote-source"><time datetime="2026-10-25">2026 年 10 月 25 日</time><a href="/notes/life-and-the-balance-sheet/" hreflang="zh-CN">《人生，一定要一直扩表吗？》 <span class="icon arrow-right" aria-hidden="true"></span></a></div>
+      <blockquote cite="https://weilisong.com/notes/life-and-the-balance-sheet/" data-tagline>
+        <span class="quote-line">我到底想最大化什么？</span>
+        <span class="quote-line">是资产负债表的规模，</span>
+        <span class="quote-line">还是快乐，或别的对自己重要的东西？</span>
+      </blockquote>
+    </section>
+
+    <section id="notes" class="journal-section writing-section" aria-labelledby="notes-title" data-reveal>
       <header class="section-line">
         <h2 id="notes-title">手记选读</h2>
-        <a class="reading-link" href="/notes/" hreflang="zh-CN">全部文章 <span aria-hidden="true">→</span></a>
+        <a class="reading-link" href="/notes/" hreflang="zh-CN">全部文章 <span class="icon arrow-right" aria-hidden="true"></span></a>
       </header>
       <div class="journal-entries">
         <article class="journal-entry">
@@ -124,12 +136,30 @@
       </div>
     </section>
 
-    <section id="profile" class="journal-section journal-bio" aria-labelledby="profile-title">
-      <h2 id="profile-title">关于我</h2>
-      <div><p>我是宋伟力，曾在量化私募做策略研究。2023 年，我自己搭服务器，10 月开始用自己的账户跑策略。</p><p>我是湖南大学管理科学与工程博士研究生，澳大利亚国立大学统计学硕士。</p><p>我也是 <a href="https://ojs.aaai.org/index.php/AAAI/article/view/33365">AlphaForge</a> 的共同作者（第二作者）。这篇论文讨论怎样挖掘和组合公式化因子，发表于 AAAI 2025。 <a href="https://arxiv.org/abs/2406.18394">arXiv <span aria-hidden="true">↗</span></a></p></div>
+    <section id="reading" class="journal-section guide-section" aria-labelledby="guide-title" data-reveal>
+      <div><h2 id="guide-title">怎样读这份实盘</h2>
+        <ol class="reading-steps">
+          <li><a href="#guide-return">读账户收益</a></li>
+          <li><a href="#guide-excess">对照基准</a></li>
+          <li><a href="#guide-drawdown">查看回撤</a></li>
+        </ol>
+      </div>
+      <dl class="reading-guide">
+        <div><dt>这个账户从什么时候开始？</dt><dd>我在 2023 年 10 月开始用自己的钱跑实盘。图上的起止日期来自实际账户记录。</dd></div>
+        <div><dt>为什么用中证500作对照？</dt><dd>这份账户报告一直用中证500作基准。两条曲线从同一个起点出发，方便对照各自走过的路。</dd></div>
+        <div id="guide-return"><dt>账户中途加钱，会算成收益吗？</dt><dd>这里用时间加权收益，按资金流入和流出的时点分段，再把各段收益连起来。</dd></div>
+        <div id="guide-excess"><dt>几何超额怎么看？</dt><dd>把账户的累计净值除以同期基准的累计净值，再减 1。正值表示这段时间账户跑在基准前面。</dd></div>
+        <div id="guide-drawdown"><dt>最大回撤衡量什么？</dt><dd>它记录区间内从此前峰值到随后谷底的最大跌幅。看收益数字时，我也会一起看这段回落。</dd></div>
+        <div><dt>在哪里看更完整的记录？</dt><dd>完整实盘报告可以选择日期范围，查看净值、回撤和逐日数据，直接打开即可阅读。</dd></div>
+      </dl>
     </section>
 
-    <section id="contact" class="journal-section journal-contact" aria-labelledby="contact-title">
+    <section id="profile" class="journal-section journal-bio" aria-labelledby="profile-title" data-reveal>
+      <h2 id="profile-title">关于我</h2>
+      <div><p>我是宋伟力，曾在量化私募做策略研究。2023 年，我自己搭服务器，10 月开始用自己的账户跑策略。</p><p>我是湖南大学管理科学与工程博士研究生，澳大利亚国立大学统计学硕士。</p><p>我也是 <a href="https://ojs.aaai.org/index.php/AAAI/article/view/33365">AlphaForge</a> 的共同作者（第二作者）。这篇论文讨论怎样挖掘和组合公式化因子，发表于 AAAI 2025。 <a href="https://arxiv.org/abs/2406.18394">arXiv <span class="icon arrow-up-right" aria-hidden="true"></span></a></p></div>
+    </section>
+
+    <section id="contact" class="journal-section journal-contact" aria-labelledby="contact-title" data-reveal>
       <div>
         <h2 id="contact-title">联系我</h2>
         <p>想聊交易或研究，欢迎给我写信。</p>
@@ -140,15 +170,16 @@
         <img src="/images/wechat-suyashuo-qr.png" alt="微信公众号苏牙说二维码" width="430" height="430" loading="lazy">
         <div><h3>微信公众号：苏牙说 · dasuyatalk</h3>
           <p>我的盘前市场笔记。扫码或在微信内搜索 dasuyatalk。</p>
-          <a href="https://mp.weixin.qq.com/s/c45VdLSXmSYlyz7NHEo8Fw">读 24 篇盘前笔记的回顾 <span aria-hidden="true">↗</span></a></div>
+          <a href="https://mp.weixin.qq.com/s/c45VdLSXmSYlyz7NHEo8Fw">读 24 篇盘前笔记的回顾 <span class="icon arrow-up-right" aria-hidden="true"></span></a></div>
       </aside>
     </section>
+    <section class="journal-section closing-action" aria-label="完整账户记录"><p>从第一天开始的实盘记录。</p><a class="report-link" data-cta="closing-live-report" href="https://www.suyainvestments.com/?utm_source=weilisong.com&amp;utm_medium=referral&amp;utm_campaign=personal_site">看我的实盘 <span class="icon arrow-up-right" aria-hidden="true"></span></a></section>
   </main>
 
   <footer class="journal-footer">
-    <span>Weili Song</span>
+    <a class="footer-brand" href="/">宋伟力 Weili Song</a>
     <p>个人自营研究与历史记录，不构成投资建议，不募集资金，不代客理财。历史表现不代表未来。</p>
-    <a href="/feed.xml">订阅文章</a>
+    <div class="footer-links"><a href="/feed.xml">订阅文章</a><a href="/site-info/#privacy">隐私说明</a><a href="/site-info/#terms">使用说明</a></div>
   </footer>
 </body>
 </html>

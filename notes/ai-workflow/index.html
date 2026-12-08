@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>从 GPT-3 Completion 到 Agentic Coding — 宋伟力</title>
   <meta name="description" content="宋伟力梳理从GPT-3 Completion到Claude Code、Codex和Agent Systems的AI协作路径。">
-  <meta name="theme-color" content="#0b2520">
+  <meta name="theme-color" content="#faf9f6">
   <meta property="og:type" content="article">
   <meta property="og:title" content="从 GPT-3 Completion 到 Agentic Coding">
   <meta property="og:description" content="从工具使用到工作方式：一条持续四年的AI协作路径。">
@@ -22,11 +22,8 @@
   <meta property="article:author" content="宋伟力">
   <link rel="canonical" href="https://weilisong.com/notes/ai-workflow/">
   <link rel="alternate" type="application/atom+xml" title="宋伟力的文章与复盘" href="https://weilisong.com/feed.xml">
-  <link rel="icon" href="/images/fav.ico">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/landing.css">
+  <link rel="icon" type="image/svg+xml" href="/images/weili-mark.svg">
+  <link rel="stylesheet" href="/assets/css/landing.css?v=20261208-folio">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -39,24 +36,21 @@
     "mainEntityOfPage": "https://weilisong.com/notes/ai-workflow/"
   }
   </script>
+  <script src="/assets/js/journal.js?v=20261208-folio" defer></script>
 </head>
 <body class="note-page">
   <a class="skip-link" href="#article-content">跳到文章正文</a>
 
-  <header class="site-header note-site-header">
-    <a class="wordmark" href="/" aria-label="返回宋伟力个人主页"><span class="wordmark-mark" aria-hidden="true">WS</span><span>宋伟力</span></a>
-    <nav class="primary-nav" aria-label="文章导航">
-      <a href="/">个人主页</a>
-      <a href="/notes/">文章与复盘</a>
-      <a href="https://github.com/sowelswl/sowelswl">GitHub Profile</a>
-    </nav>
-    <div class="header-actions"><a class="header-cta" href="/notes/">全部文章 <span aria-hidden="true">↗</span></a></div>
+  <header class="journal-header">
+    <a class="journal-name" href="/"><span class="wordmark-mark" aria-hidden="true">WS</span><span>宋伟力</span></a>
+    <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="打开导航菜单" data-close-label="关闭导航菜单" hidden><span></span><span></span></button>
+    <nav id="site-menu" aria-label="文章导航"><a href="/#performance">实盘</a><a href="/notes/" aria-current="location">手记</a><a href="/#profile">关于我</a><a class="edition" href="/en/" lang="en" hreflang="en">English</a></nav>
   </header>
 
   <main>
     <article data-note-author="宋伟力">
       <header class="note-hero note-hero-ai section-shell">
-        <a class="note-back" href="/notes/">← 文章与复盘</a>
+        <a class="note-back" href="/notes/"><span class="icon arrow-left" aria-hidden="true"></span> 文章与复盘</a>
         <p class="eyebrow">AI workflow · 02</p>
         <h1>从 GPT-3 Completion 到 Agentic Coding</h1>
         <p class="note-deck">我关心的从来不只是某一个模型，而是 AI 如何从一个回答问题的工具，逐步进入写作、研究、开发与决策的完整工作流。</p>
@@ -67,7 +61,7 @@
         </div>
       </header>
 
-      <div class="note-layout section-shell">
+      <div class="note-layout section-shell" data-reveal>
         <aside class="note-toc" aria-label="文章目录">
           <p>文章目录</p>
           <a href="#beginning">01 起点</a>
@@ -80,21 +74,21 @@
         <div id="article-content" class="note-body">
           <p class="note-lead">我从 2022 年下半年、GPT-3.5 发布之前开始把大语言模型纳入日常工作。四年里，使用方式经历了四次明显变化：从单次补全，到持续对话，再到 AI 原生开发环境，最后进入由 Claude Code、Codex 与 Agent Systems 共同组成的工作流。</p>
 
-          <section id="beginning">
+          <section id="beginning" data-reveal>
             <span class="note-section-index">01 · 2022 H2</span>
             <h2>起点：GPT-3 Completion</h2>
             <p>最早的使用场景是学术论文写作。那时没有今天成熟的聊天产品，我通过 GPT-3 Completion 辅助英文表达、改写和结构整理。它更像一种增强型文本工具：上下文短，协作方式也更接近一次性的输入与输出。</p>
             <p>但这一步已经改变了我对个人生产力的想象。复杂任务不一定要等到“完全自动化”才有价值；只要一个环节被明显压缩，整个工作流就会重新排列。</p>
           </section>
 
-          <section id="conversation">
+          <section id="conversation" data-reveal>
             <span class="note-section-index">02 · 2022—2024</span>
             <h2>从补全走向对话协作</h2>
             <p>随后，Claude Chat + GPT Chat 成为主要工具。使用场景从句子层面的修改扩展到学术文档、研究思路和量化策略开发。对话让模型能够保留更完整的任务上下文，也让我开始把工作拆成连续反馈，而不是期待一次得到最终答案。</p>
             <p>这段时期形成了一个至今仍然重要的习惯：高质量协作依赖清晰目标、充分上下文和可验证结果。模型能力重要，但人如何定义问题同样重要。</p>
           </section>
 
-          <section id="ide">
+          <section id="ide" data-reveal>
             <span class="note-section-index">03 · 2024</span>
             <h2>Cursor：模型进入工程环境</h2>
             <p>2024 年，我转入 Cursor 等 LLM-driven IDE。变化不只是“写代码更快”，而是模型开始理解项目结构、跨文件修改，并参与从定位问题到实现验证的完整过程。</p>
@@ -103,7 +97,7 @@
 
           <blockquote class="note-pullquote">AI 的价值不只在于替你完成一步，而在于让你重新设计整条工作流。</blockquote>
 
-          <section id="agents">
+          <section id="agents" data-reveal>
             <span class="note-section-index">04 · 2025 H2—至今</span>
             <h2>Claude Code、Codex 与 Agent Systems</h2>
             <p>从 2025 年中开始，我把开发工作全面迁移到 Agentic Coding：Claude Code 是日常主力，Codex 用于更自主、异步的开发任务，同时持续搭建不同用途的 Agent Systems。</p>
@@ -115,7 +109,7 @@
             <p>我现在更关注的不是“哪一个模型最好”，而是如何让不同能力在一个可控流程里协作：明确权限，保留验证环节，让自动化服务于结果，而不是制造更多需要人收拾的中间产物。</p>
           </section>
 
-          <section id="overflow">
+          <section id="overflow" data-reveal>
             <span class="note-section-index">05 · Belief</span>
             <h2>我所理解的“智能的溢出”</h2>
             <p>我的核心判断是：AI 正在带来一种<strong>智能的溢出</strong>。过去需要长期专业训练才能跨过的门槛，会因为模型能力与工具化而显著降低。越来越多的人可以更快到达 <em>Expertise</em>——能够独立完成专业任务的水平。</p>
@@ -147,14 +141,15 @@
       <a href="/notes/quant-to-discretionary/">
         <small>上一篇 · 交易复盘</small>
         <strong>为什么我从个人量化转向主观交易 + LLM</strong>
-        <span aria-hidden="true">↗</span>
+        <span class="icon arrow-up-right" aria-hidden="true"></span>
       </a>
     </nav>
   </main>
 
-  <footer class="site-footer">
-    <div><a class="wordmark wordmark-footer" href="/"><span class="wordmark-mark" aria-hidden="true">WS</span><span>宋伟力</span></a><p>主观交易、AI辅助决策与量化研究。</p></div>
-    <div class="footer-note"><p>文章仅记录个人研究与实践，不构成投资建议。</p><p>© 2026 宋伟力</p></div>
+  <footer class="journal-footer">
+    <a class="footer-brand" href="/">宋伟力 Weili Song</a>
+    <p>个人自营研究与历史记录，不构成投资建议，不募集资金，不代客理财。历史表现不代表未来。</p>
+    <div class="footer-links"><a href="/feed.xml">订阅文章</a><a href="/site-info/#privacy">隐私说明</a><a href="/site-info/#terms">使用说明</a></div>
   </footer>
 </body>
 </html>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Weili Song | Trading journal and live portfolio</title>
   <meta name="description" content="I trade Chinese A shares in my own account. These are my trading notes, my portfolio history and the questions I am still thinking through.">
-  <meta name="theme-color" content="#fffdf8">
+  <meta name="theme-color" content="#faf9f6">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Weili Song | Trading journal and live portfolio">
   <meta property="og:description" content="I trade Chinese A shares in my own account. These are my trading notes, my portfolio history and the questions I am still thinking through.">
@@ -22,12 +22,9 @@
   <link rel="alternate" hreflang="zh-CN" href="https://weilisong.com/">
   <link rel="alternate" hreflang="en" href="https://weilisong.com/en/">
   <link rel="alternate" type="application/atom+xml" title="Weili Song — Notes" href="https://weilisong.com/feed.xml">
-  <link rel="icon" href="/images/fav.ico">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="/images/weili-mark.svg">
   <link rel="stylesheet" href="/assets/css/landing.css?v=20260817-identity">
-  <link rel="stylesheet" href="/assets/css/journal.css?v=20261208">
+  <link rel="stylesheet" href="/assets/css/journal.css?v=20261208-folio">
   <script src="/assets/js/performance-teaser.js?v=20261208-journal" defer></script>
   <script type="application/ld+json">
   {
@@ -43,37 +40,42 @@
     }
   }
   </script>
+  <script src="/assets/js/journal.js?v=20261208-folio" defer></script>
 </head>
 <body class="journal-page">
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="journal-header">
-    <a class="journal-name" href="/en/" aria-current="page"><span>Weili Song</span><span lang="zh-CN">宋伟力</span></a>
-    <nav aria-label="Primary navigation"><a href="#performance">Portfolio</a><a href="#notes">Writing</a><a href="#profile">About</a><a class="edition" href="/" lang="zh-CN" hreflang="zh-CN">中文</a></nav>
+    <a class="journal-name" href="/en/" aria-current="page"><span class="wordmark-mark" aria-hidden="true">WS</span><span>Weili Song</span></a>
+    <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu" data-close-label="Close menu" hidden><span></span><span></span></button>
+    <nav id="site-menu" aria-label="Primary navigation"><a href="#performance">Portfolio</a><a href="#notes">Writing</a><a href="#profile">About</a><a class="edition" href="/" lang="zh-CN" hreflang="zh-CN">中文</a></nav>
   </header>
 
   <main id="main-content" class="journal-main">
     <section class="hero journal-hero" aria-labelledby="hero-title">
       <div class="entry-copy">
         <p class="entry-meta">Trading journal <span aria-hidden="true">/</span> <time datetime="2026-10-20">20 October 2026</time></p>
-        <h1 id="hero-title">A small account gives me room to move.</h1>
+        <h1 id="hero-title" data-wrap-before="gives me">A small account gives me room to move.</h1>
         <p class="entry-intro">In early 2024, I watched large funds take heavy losses in China’s smallest stocks. It changed how I thought about scale. When I trade my own money, I can move to cash whenever I choose.</p>
         <div class="entry-actions">
-          <a class="report-link" data-cta="hero-live-report" href="https://www.suyainvestments.com/?utm_source=weilisong.com&amp;utm_medium=referral&amp;utm_campaign=personal_site_en">View my live portfolio <span aria-hidden="true">↗</span></a>
-          <a class="reading-link" href="/notes/three-years-live-quant/" hreflang="zh-CN">Three years of live trading (in Chinese) <span aria-hidden="true">→</span></a>
+          <a class="report-link" data-cta="hero-live-report" href="https://www.suyainvestments.com/?utm_source=weilisong.com&amp;utm_medium=referral&amp;utm_campaign=personal_site_en">View my live portfolio <span class="icon arrow-up-right" aria-hidden="true"></span></a>
+          <a class="reading-link" href="/notes/three-years-live-quant/" hreflang="zh-CN">Three years of live trading (in Chinese) <span class="icon arrow-right" aria-hidden="true"></span></a>
         </div>
       </div>
-      <picture class="portrait-picture">
-        <source type="image/webp" srcset="/images/weilisong-portrait-640.webp 640w, /images/weilisong-portrait-960.webp 960w" sizes="(max-width: 760px) 72px, 232px">
+      <figure class="portrait-print">
+        <picture class="portrait-picture">
+        <source type="image/webp" srcset="/images/weilisong-portrait-640.webp 640w, /images/weilisong-portrait-960.webp 960w" sizes="(max-width: 760px) min(80vw, 320px), (max-width: 1000px) 33vw, 384px">
         <img src="/images/weilisong-portrait-960.webp" alt="Portrait of Weili Song" width="960" height="1441" fetchpriority="high">
       </picture>
+        <figcaption><span>Weili Song</span><span>Trading since <time datetime="2023-10">Oct 2023</time></span></figcaption>
+      </figure>
     </section>
 
-    <section id="performance" class="journal-section account" aria-labelledby="performance-title" data-component="performance-teaser">
+    <section id="performance" class="journal-section account" aria-labelledby="performance-title" data-component="performance-teaser" data-status="idle" data-reveal>
       <header class="section-line">
         <h2 id="performance-title">My live portfolio</h2>
-        <a class="reading-link" data-cta="performance-live-report" href="https://www.suyainvestments.com/?utm_source=weilisong.com&amp;utm_medium=referral&amp;utm_campaign=personal_site_en">Full report <span aria-hidden="true">↗</span></a>
+        <a class="reading-link" data-cta="performance-live-report" href="https://www.suyainvestments.com/?utm_source=weilisong.com&amp;utm_medium=referral&amp;utm_campaign=personal_site_en">Full report <span class="icon arrow-up-right" aria-hidden="true"></span></a>
       </header>
-      <p class="section-intro">I trade Chinese A shares in this account. Returns are time-weighted, with the CSI 500 as the benchmark.
+      <p class="section-intro">I trade Chinese A shares in this account. Returns are time weighted, with the CSI 500 as the benchmark.
         <span class="as-of">As of <time data-performance="as-of">latest observation</time></span></p>
       <div class="account-layout">
         <dl class="account-metrics">
@@ -81,7 +83,7 @@
             <div><dt>Geometric excess</dt><dd data-performance="total-excess">—</dd></div>
             <div><dt>Maximum drawdown</dt><dd data-performance="max-drawdown">—</dd></div>
           </dl>
-        <div class="account-chart" data-performance-chart data-status="loading">
+        <div class="account-chart" data-performance-chart data-status="idle">
           <div class="chart-figure">
             <div class="plot-heading"><span>Growth of 1 yuan</span><div class="plot-key"><span>Portfolio</span><span>CSI 500</span></div></div>
             <div class="plot-area">
@@ -90,6 +92,7 @@
             </div>
             <div class="plot-dates"><time data-chart-date="start">First observation</time><time data-chart-date="end">Latest observation</time></div>
           </div>
+          <p class="chart-empty">At least two observations are needed to draw this comparison. You can read <a href="/notes/three-years-live-quant/" hreflang="zh-CN">the dated account review (in Chinese)</a> in the meantime.</p>
           <p class="chart-missing">For the charts I saved after three years of trading, see <a href="/notes/three-years-live-quant/" hreflang="zh-CN">my October 2026 journal entry (in Chinese)</a>.</p>
         </div>
       </div>
@@ -97,10 +100,19 @@
       <noscript><p>Open the full report for the account history.</p></noscript>
     </section>
 
-    <section id="notes" class="journal-section" aria-labelledby="notes-title">
+    <section class="reflection" aria-label="From my journal">
+      <div class="quote-source"><time datetime="2026-10-25">25 October 2026</time><a href="/notes/life-and-the-balance-sheet/" hreflang="zh-CN">Does my balance sheet always need to grow? (in Chinese) <span class="icon arrow-right" aria-hidden="true"></span></a></div>
+      <blockquote cite="https://weilisong.com/notes/life-and-the-balance-sheet/" data-tagline>
+        <span class="quote-line">What do I really want to maximize?</span>
+        <span class="quote-line">The size of my balance sheet,</span>
+        <span class="quote-line">my happiness, or something else I care about?</span>
+      </blockquote>
+    </section>
+
+    <section id="notes" class="journal-section writing-section" aria-labelledby="notes-title" data-reveal>
       <header class="section-line">
         <h2 id="notes-title">Selected writing</h2>
-        <a class="reading-link" href="/notes/" hreflang="zh-CN">All essays (in Chinese) <span aria-hidden="true">→</span></a>
+        <a class="reading-link" href="/notes/" hreflang="zh-CN">All essays (in Chinese) <span class="icon arrow-right" aria-hidden="true"></span></a>
       </header>
       <div class="journal-entries">
         <article class="journal-entry">
@@ -118,12 +130,30 @@
       </div>
     </section>
 
-    <section id="profile" class="journal-section journal-bio" aria-labelledby="profile-title">
-      <h2 id="profile-title">About me</h2>
-      <div><p>I’m Weili Song. I worked in quantitative research at a fund before setting up my own server in 2023. I started trading my account that October.</p><p>I’m a doctoral researcher in Management Science and Engineering at Hunan University and hold a Master of Statistics from the Australian National University.</p><p>I’m the second author of <a href="https://ojs.aaai.org/index.php/AAAI/article/view/33365">AlphaForge</a>, a paper on finding and combining formulaic alpha factors (AAAI 2025). <a href="https://arxiv.org/abs/2406.18394">arXiv <span aria-hidden="true">↗</span></a></p></div>
+    <section id="reading" class="journal-section guide-section" aria-labelledby="guide-title" data-reveal>
+      <div><h2 id="guide-title">Reading the numbers</h2>
+        <ol class="reading-steps">
+          <li><a href="#guide-return">Read the return</a></li>
+          <li><a href="#guide-excess">Compare the benchmark</a></li>
+          <li><a href="#guide-drawdown">Check the drawdown</a></li>
+        </ol>
+      </div>
+      <dl class="reading-guide">
+        <div><dt>When did the account start?</dt><dd>I started trading my own money in October 2023. The dates under the chart come from the account history.</dd></div>
+        <div><dt>Why show the CSI 500?</dt><dd>The CSI 500 is the benchmark in my account report. Both lines start from the same value so their paths can be compared.</dd></div>
+        <div id="guide-return"><dt>Do deposits count as returns?</dt><dd>The report uses time weighted returns. It separates the periods around cash flows and compounds the returns across them.</dd></div>
+        <div id="guide-excess"><dt>What does geometric excess mean?</dt><dd>Divide the growth of the account by the growth of its benchmark, then subtract one. A positive result puts the account ahead over that period.</dd></div>
+        <div id="guide-drawdown"><dt>What does maximum drawdown measure?</dt><dd>It is the largest fall from a previous peak to a later low within the period. I read it alongside the return.</dd></div>
+        <div><dt>Where are the underlying observations?</dt><dd>The full report lets you select a date range and inspect daily values, returns and drawdowns. It is open to read.</dd></div>
+      </dl>
     </section>
 
-    <section id="contact" class="journal-section journal-contact" aria-labelledby="contact-title">
+    <section id="profile" class="journal-section journal-bio" aria-labelledby="profile-title" data-reveal>
+      <h2 id="profile-title">About me</h2>
+      <div><p>I’m Weili Song. I worked in quantitative research at a fund before setting up my own server in 2023. I started trading my account that October.</p><p>I’m a doctoral researcher in Management Science and Engineering at Hunan University and hold a Master of Statistics from the Australian National University.</p><p>I’m the second author of <a href="https://ojs.aaai.org/index.php/AAAI/article/view/33365">AlphaForge</a>, a paper on finding and combining formulaic alpha factors (AAAI 2025). <a href="https://arxiv.org/abs/2406.18394">arXiv <span class="icon arrow-up-right" aria-hidden="true"></span></a></p></div>
+    </section>
+
+    <section id="contact" class="journal-section journal-contact" aria-labelledby="contact-title" data-reveal>
       <div>
         <h2 id="contact-title">Get in touch</h2>
         <p>If you’d like to compare trading notes or discuss a research question, email me.</p>
@@ -134,15 +164,16 @@
         <img src="/images/wechat-suyashuo-qr.png" alt="QR code for the Suya Talk WeChat Official Account" width="430" height="430" loading="lazy">
         <div><h3>WeChat Official Account: 苏牙说 · dasuyatalk</h3>
           <p>I write about the market before it opens. Scan the code or search dasuyatalk in WeChat.</p>
-          <a href="https://mp.weixin.qq.com/s/c45VdLSXmSYlyz7NHEo8Fw">Read a review of 24 entries (in Chinese) <span aria-hidden="true">↗</span></a></div>
+          <a href="https://mp.weixin.qq.com/s/c45VdLSXmSYlyz7NHEo8Fw">Read a review of 24 entries (in Chinese) <span class="icon arrow-up-right" aria-hidden="true"></span></a></div>
       </aside>
     </section>
+    <section class="journal-section closing-action" aria-label="Full account record"><p>My account, from the first trading day.</p><a class="report-link" data-cta="closing-live-report" href="https://www.suyainvestments.com/?utm_source=weilisong.com&amp;utm_medium=referral&amp;utm_campaign=personal_site_en">View my live portfolio <span class="icon arrow-up-right" aria-hidden="true"></span></a></section>
   </main>
 
   <footer class="journal-footer">
-    <span>Weili Song</span>
+    <a class="footer-brand" href="/en/">Weili Song</a>
     <p>Personal trading history. Not personalized investment advice, a solicitation, or a guarantee of future performance.</p>
-    <a href="/feed.xml">Subscribe (Atom)</a>
+    <div class="footer-links"><a href="/feed.xml">Subscribe (Atom)</a><a href="/site-info/#privacy" hreflang="zh-CN">Privacy</a><a href="/site-info/#terms" hreflang="zh-CN">Terms</a></div>
   </footer>
 </body>
 </html>

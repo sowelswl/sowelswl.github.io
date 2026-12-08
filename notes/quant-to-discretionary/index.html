@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>为什么我从个人量化转向主观交易 + LLM — 宋伟力</title>
   <meta name="description" content="宋伟力回顾个人量化实盘阶段，以及将当前主线转向A股主观交易与AI辅助决策的原因。">
-  <meta name="theme-color" content="#0b2520">
+  <meta name="theme-color" content="#faf9f6">
   <meta property="og:type" content="article">
   <meta property="og:title" content="为什么我从个人量化转向主观交易 + LLM">
   <meta property="og:description" content="这不是对量化的否定，而是一次基于实盘经验的角色重排。">
@@ -22,11 +22,8 @@
   <meta property="article:author" content="宋伟力">
   <link rel="canonical" href="https://weilisong.com/notes/quant-to-discretionary/">
   <link rel="alternate" type="application/atom+xml" title="宋伟力的文章与复盘" href="https://weilisong.com/feed.xml">
-  <link rel="icon" href="/images/fav.ico">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/landing.css">
+  <link rel="icon" type="image/svg+xml" href="/images/weili-mark.svg">
+  <link rel="stylesheet" href="/assets/css/landing.css?v=20261208-folio">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -39,29 +36,21 @@
     "mainEntityOfPage": "https://weilisong.com/notes/quant-to-discretionary/"
   }
   </script>
+  <script src="/assets/js/journal.js?v=20261208-folio" defer></script>
 </head>
 <body class="note-page">
   <a class="skip-link" href="#article-content">跳到文章正文</a>
 
-  <header class="site-header note-site-header">
-    <a class="wordmark" href="/" aria-label="返回宋伟力个人主页">
-      <span class="wordmark-mark" aria-hidden="true">WS</span>
-      <span>宋伟力</span>
-    </a>
-    <nav class="primary-nav" aria-label="文章导航">
-      <a href="/">个人主页</a>
-      <a href="/notes/">文章与复盘</a>
-      <a href="https://www.suyainvestments.com/?utm_source=weilisong.com&amp;utm_medium=referral&amp;utm_campaign=trading_note">实盘报告</a>
-    </nav>
-    <div class="header-actions">
-      <a class="header-cta" href="/notes/">全部文章 <span aria-hidden="true">↗</span></a>
-    </div>
+  <header class="journal-header">
+    <a class="journal-name" href="/"><span class="wordmark-mark" aria-hidden="true">WS</span><span>宋伟力</span></a>
+    <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="打开导航菜单" data-close-label="关闭导航菜单" hidden><span></span><span></span></button>
+    <nav id="site-menu" aria-label="文章导航"><a href="/#performance">实盘</a><a href="/notes/" aria-current="location">手记</a><a href="/#profile">关于我</a><a class="edition" href="/en/" lang="en" hreflang="en">English</a></nav>
   </header>
 
   <main>
     <article data-note-author="宋伟力">
       <header class="note-hero section-shell">
-        <a class="note-back" href="/notes/">← 文章与复盘</a>
+        <a class="note-back" href="/notes/"><span class="icon arrow-left" aria-hidden="true"></span> 文章与复盘</a>
         <p class="eyebrow">Trading review · 01</p>
         <h1>为什么我从个人量化转向主观交易 + LLM</h1>
         <p class="note-deck">这不是一篇宣告量化失效的文章。它记录的是：当实盘经验改变了我的判断后，我如何重新安排人、模型与 AI 的角色。</p>
@@ -72,7 +61,7 @@
         </div>
       </header>
 
-      <div class="note-layout section-shell">
+      <div class="note-layout section-shell" data-reveal>
         <aside class="note-toc" aria-label="文章目录">
           <p>文章目录</p>
           <a href="#quant-era">01 量化阶段</a>
@@ -85,7 +74,7 @@
         <div id="article-content" class="note-body">
           <p class="note-lead">从 2023 年到 2025 年 11 月，我的主要工作围绕量化交易展开：构建中证 500 增强策略、完成实盘流程，并持续处理研究、数据与执行之间的落差。到 2025 年末，我把当前主线转向了<strong>主观交易 + AI 辅助</strong>，量化则从唯一主线变成支撑判断的方法。</p>
 
-          <section id="quant-era">
+          <section id="quant-era" data-reveal>
             <span class="note-section-index">01</span>
             <h2>量化阶段给了我什么</h2>
             <p>量化训练最重要的价值，不只是写出一个策略。它逼迫我定义问题、保存证据、区分样本内与样本外，并把收益和风险放在同一个评价框架里。真实运行又进一步暴露了研究代码、交易成本、执行偏差与心理压力之间的距离。</p>
@@ -94,7 +83,7 @@
 
           <blockquote class="note-pullquote">转向不是把系统丢掉，而是让系统服务于判断。</blockquote>
 
-          <section id="pivot">
+          <section id="pivot" data-reveal>
             <span class="note-section-index">02</span>
             <h2>实盘改变了我的判断</h2>
             <p>促成转向的直接原因很朴素：我的经验判断是，<strong>个人量化难以持续跑赢主观交易</strong>。这里谈的是我在自身资源、研究边界与市场环境下得到的结论，不是对所有量化策略或所有人的普遍判断。</p>
@@ -106,14 +95,14 @@
             </div>
           </section>
 
-          <section id="llm">
+          <section id="llm" data-reveal>
             <span class="note-section-index">03</span>
             <h2>LLM 改变了个人研究者的能力边界</h2>
             <p>转向发生的另一个原因，是我看到了 LLM 在交易研究里的潜力。它不能替代最终决策，也不应该替人承担风险，但它可以帮助个人研究者更快地整理信息、比较观点、搭建研究工具，并把大量重复性的工作交给 Agent 系统。</p>
             <p>我希望形成的不是“让 AI 给出股票答案”，而是一个更完整的决策支持系统：人负责目标、判断与责任，AI 扩展信息处理和研究自动化，量化方法负责结构化检验。</p>
           </section>
 
-          <section id="allocation">
+          <section id="allocation" data-reveal>
             <span class="note-section-index">04</span>
             <h2>2026 年的精力配置：80 / 20</h2>
             <div class="note-allocation" aria-label="2026年第二季度精力配置">
@@ -134,7 +123,7 @@
             <p>对商品、可转债、海外权益和宏观框架的探索计划放在 2027—2028 年，并以当前体系是否成熟为前提。</p>
           </section>
 
-          <section id="unchanged">
+          <section id="unchanged" data-reveal>
             <span class="note-section-index">05</span>
             <h2>变化的是主线，不变的是纪律</h2>
             <p>交易方法可以变化，但几件事不应该变化：尊重能力圈、控制无法承受的损失、保留可复盘的证据，以及对自己不知道什么保持诚实。</p>
@@ -154,14 +143,15 @@
       <a href="/notes/ai-workflow/">
         <small>下一篇 · AI 工作流</small>
         <strong>从 GPT-3 Completion 到 Agentic Coding</strong>
-        <span aria-hidden="true">↗</span>
+        <span class="icon arrow-up-right" aria-hidden="true"></span>
       </a>
     </nav>
   </main>
 
-  <footer class="site-footer">
-    <div><a class="wordmark wordmark-footer" href="/"><span class="wordmark-mark" aria-hidden="true">WS</span><span>宋伟力</span></a><p>主观交易、AI辅助决策与量化研究。</p></div>
-    <div class="footer-note"><p>文章仅记录个人研究与实践，不构成投资建议。</p><p>© 2026 宋伟力</p></div>
+  <footer class="journal-footer">
+    <a class="footer-brand" href="/">宋伟力 Weili Song</a>
+    <p>个人自营研究与历史记录，不构成投资建议，不募集资金，不代客理财。历史表现不代表未来。</p>
+    <div class="footer-links"><a href="/feed.xml">订阅文章</a><a href="/site-info/#privacy">隐私说明</a><a href="/site-info/#terms">使用说明</a></div>
   </footer>
 </body>
 </html>
