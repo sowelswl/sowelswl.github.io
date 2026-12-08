@@ -7,7 +7,6 @@
       text { font-family: Geist, "PingFang SC", "Microsoft YaHei", sans-serif; }
     </style>
     <linearGradient id="headline"><stop stop-color="#000000"/><stop offset="1" stop-color="#666666"/></linearGradient>
-    <filter id="portrait"><feColorMatrix type="saturate" values="0"/></filter>
   </defs>
   <rect width="1200" height="630" fill="#faf9f6"/>
   <rect x="64" y="52" width="48" height="48" rx="12" fill="#275d48"/>
@@ -21,7 +20,7 @@
   <text x="64" y="416" font-size="24" fill="#59635c">《实盘三年，纪念一下》</text>
   <rect x="791" y="162" width="320" height="320" transform="rotate(-3 951 322)" fill="#dce3d6"/>
   <rect x="800" y="170" width="320" height="320" fill="white" stroke="#d1d5cb"/>
-  <image href="../weilisong-portrait-640.webp" x="812" y="182" width="296" height="296" preserveAspectRatio="xMidYMin slice" filter="url(#portrait)"/>
+  <image href="../weilisong-portrait-640.webp" x="812" y="182" width="296" height="296" preserveAspectRatio="xMidYMin slice"/>
   <path d="M64 525h1072" stroke="#d1d5cb"/>
   <text x="64" y="574" font-size="20" fill="#275d48">实盘始于 2023.10</text>
   <text x="1136" y="574" font-size="20" fill="#59635c" text-anchor="end">宋伟力个人网站</text>

@@ -61,7 +61,6 @@
   aspect-ratio: 6 / 5;
   object-fit: cover;
   object-position: 50% 4%;
-  filter: grayscale(1);
 }
 .portrait-print figcaption { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .25rem .75rem; padding: .75rem .25rem 0; }
 .portrait-print figcaption > span:first-child { color: var(--ink); font: var(--title-4); }

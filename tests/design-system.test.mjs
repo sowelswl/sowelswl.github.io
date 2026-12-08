@@ -103,6 +103,23 @@ test("the portrait crop leaves headroom in both layouts and the share card uses 
   assert.match(await read("sitemap.xml"), /<loc>https:\/\/weilisong\.com\/site-info\/<\/loc>/)
 })
 
+test("homepage portraits keep the original color in every layout", async () => {
+  const css = await read("assets/css/journal.css")
+  const portraitRules = [...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)]
+    .filter(([, selector]) => /\.portrait-(?:picture|print)\b/.test(selector))
+  assert.ok(portraitRules.length > 0)
+  for (const [, , declarations] of portraitRules) {
+    assert.doesNotMatch(declarations, /\bfilter\s*:[^;}]*\b(?:grayscale|saturate|sepia)\(/i)
+  }
+})
+
+test("the share card displays the supplied color portrait directly", async () => {
+  const svg = await read("images/social/og-home.svg")
+  const portrait = svg.match(/<image\b[^>]*href="\.\.\/weilisong-portrait-640\.webp"[^>]*>/)?.[0]
+  assert.ok(portrait)
+  assert.doesNotMatch(portrait, /\bfilter\s*=/i)
+})
+
 test("bilingual headlines offer deliberate phrase boundaries and shorter notes omit repeated navigation", async () => {
   for (const [path, nextPhrase] of [["index.html", "船小好掉头。"], ["en/index.html", "gives me"]]) {
     const html = await read(path)
