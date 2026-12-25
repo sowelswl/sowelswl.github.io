@@ -87,5 +87,10 @@ test("the Chinese homepage and archive promote the representative WeChat article
   }
   assert.match(archive, new RegExp(articleTitle))
   assert.doesNotMatch(chinese, /零失准|少亏了10%/)
-  assert.match(archive, /<span>03 篇<\/span>/)
+
+  const links = [...archive.matchAll(/<h3><a href="([^"]+)"/g)].map(match => match[1])
+  assert.equal(links.filter(url => url === articleUrl).length, 1)
+  assert.equal(new Set(links).size, links.length, "each article must be listed only once")
+  const displayed = archive.match(/class="archive-heading"[\s\S]*?<span>(\d+) 篇<\/span>/)?.[1]
+  assert.equal(displayed, String(links.length).padStart(2, "0"))
 })

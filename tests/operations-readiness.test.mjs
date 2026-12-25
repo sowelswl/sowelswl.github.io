@@ -90,6 +90,14 @@ test("legacy inherited pages are excluded from the public GitHub Pages build", a
   }
 })
 
+test("GitHub Pages excludes the test suite and local verification scripts", async () => {
+  const config = await read("_config.yml")
+  const excludes = config.match(/^exclude:\n((?:  - .+\n?)+)/m)?.[1] ?? ""
+  for (const directory of ["tests", "scripts"]) {
+    assert.ok(excludes.split("\n").includes(`  - ${directory}`), directory)
+  }
+})
+
 test("the public 404 page returns visitors to the current personal profile", async () => {
   const html = await read("404.html")
 

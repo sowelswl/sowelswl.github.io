@@ -66,6 +66,8 @@ disqus:
 
 include: [".htaccess"]
 exclude:
+  - tests
+  - scripts
   - _config_bak.yml
   - backup
   - blogs
