@@ -1,4 +1,5 @@
 import assert from "node:assert/strict"
+import { createHash } from "node:crypto"
 import { readFile } from "node:fs/promises"
 import test from "node:test"
 
@@ -6,6 +7,11 @@ const root = new URL("../", import.meta.url)
 
 async function read(path) {
   return readFile(new URL(path, root), "utf8")
+}
+
+function stylesheetHref(name, css) {
+  const version = createHash("sha256").update(css).digest("hex").slice(0, 12)
+  return `href="/assets/css/${name}.css?v=${version}"`
 }
 
 test("the first screen pairs a published personal judgment with the real account report", async () => {
@@ -91,7 +97,7 @@ test("homepage includes baseline accessibility, responsive, and metadata support
   assert.match(html, /<meta name="viewport" content="width=device-width, initial-scale=1">/)
   assert.match(html, /<meta name="description"/)
   assert.match(html, /<meta property="og:title"/)
-  assert.match(html, /href="\/assets\/css\/landing\.css\?v=20260817-identity"/)
+  assert.ok(html.includes(stylesheetHref("landing", css)))
   assert.match(html, /class="skip-link"/)
   assert.match(html, /aria-label="主要导航"/)
   assert.match(html, /<main id="main-content"/)
@@ -100,6 +106,21 @@ test("homepage includes baseline accessibility, responsive, and metadata support
   assert.match(css, /\.research-feature,\s*\.research-card\s*\{[^}]*min-width:\s*0;/s)
   assert.match(css, /@media \(max-width: 760px\)/)
   assert.match(css, /@media \(prefers-reduced-motion: reduce\)/)
+})
+
+test("published pages reference the current stylesheet versions even when prior CSS is cached", async () => {
+  const sitemap = await read("sitemap.xml")
+  const pages = [...sitemap.matchAll(/<loc>https:\/\/weilisong\.com\/([^<]*)<\/loc>/g)]
+    .map(match => match[1] + "index.html")
+  const landing = stylesheetHref("landing", await read("assets/css/landing.css"))
+  const journal = stylesheetHref("journal", await read("assets/css/journal.css"))
+  for (const page of [...pages, "404.html", "aboutmeCN/index.html", "zh/index.html", "connect/private-research/index.html"]) {
+    const html = await read(page)
+    assert.ok(html.includes(landing), page + " uses stale landing CSS")
+    if (html.includes("/assets/css/journal.css")) {
+      assert.ok(html.includes(journal), page + " uses stale journal CSS")
+    }
+  }
 })
 
 test("the reading layout keeps a responsive portrait, visible keyboard focus and chart fallback", async () => {
