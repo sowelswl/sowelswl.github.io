@@ -255,9 +255,14 @@
   .archive-heading { padding-bottom: 1rem; }
   .archive-heading h2 { font: var(--heading-6); }
   .archive-entry-meta { flex-direction: row; align-items: baseline; flex-wrap: wrap; gap: .25rem 1rem; font: var(--caption-4); }
-  .archive-entry h3 a { padding-right: 2rem; text-wrap: pretty; }
+  .archive-entry h3 a {
+    min-height: 2.75rem;
+    margin-block: -.25rem;
+    padding: .5rem 2rem .5rem 0;
+    text-wrap: pretty;
+  }
   .archive-entry p { padding-right: 0; margin-top: .25rem; }
-  .archive-entry h3 a::after { width: 1.25rem; height: 1.25rem; }
+  .archive-entry h3 a::after { top: .75rem; width: 1.25rem; height: 1.25rem; }
   .notes-archive { padding-block: 2rem 3rem; }
 }
 @media (max-width: 360px) {

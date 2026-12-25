@@ -74,6 +74,34 @@
     window.addEventListener("pagehide", () => setMenu(false))
   }
 
+  const chapters = Array.from(document.querySelectorAll(".note-toc a[href^='#']"), link => ({
+    link, section: document.getElementById(link.hash.slice(1)),
+  })).filter(chapter => chapter.section)
+  if (chapters.length) {
+    let frame = 0
+    let current
+    function markChapter() {
+      frame = 0
+      const readingLine = Math.max(112, innerHeight * .25)
+      let next
+      for (const { link, section } of chapters) {
+        if (section.getBoundingClientRect().top > readingLine) break
+        next = link
+      }
+      if (current === next) return
+      current?.removeAttribute("aria-current")
+      next?.setAttribute("aria-current", "location")
+      current = next
+    }
+    function scheduleChapter() {
+      if (!frame) frame = requestAnimationFrame(markChapter)
+    }
+    window.addEventListener("scroll", scheduleChapter, { passive: true })
+    window.addEventListener("resize", scheduleChapter)
+    window.addEventListener("pageshow", scheduleChapter)
+    document.fonts.ready.then(scheduleChapter)
+  }
+
   if (!("IntersectionObserver" in window)) return
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {

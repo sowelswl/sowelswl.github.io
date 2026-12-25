@@ -22,8 +22,16 @@
 
   const locale = document.documentElement.lang.startsWith("zh") ? "zh-CN" : "en-GB"
   const formatDate = (date, options) => new Intl.DateTimeFormat(locale, options).format(new Date(`${date}T00:00:00`))
+  const isCalendarDay = (date) => {
+    if (typeof date !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return false
+    return new Date(`${date}T00:00:00`).getDate() === Number(date.slice(-2))
+  }
+  const request = (url) => fetch(url, {
+    headers: { Accept: "application/json" },
+    signal: globalThis.AbortSignal?.timeout?.(12000),
+  })
 
-  fetch(statsEndpoint, { headers: { Accept: "application/json" } })
+  request(statsEndpoint)
     .then((response) => {
       if (!response.ok) throw new Error("Performance summary unavailable")
       return response.json()
@@ -34,18 +42,19 @@
       const maxDrawdown = data.risk_metrics.formatted.max_drawdown
       const endDate = data.period.end_date
 
-      if (![totalReturn, totalExcess, maxDrawdown, endDate].every((value) => typeof value === "string")) {
+      if (!isCalendarDay(endDate) || ![totalReturn, totalExcess, maxDrawdown].every((value) => typeof value === "string" && value.trim())) {
         throw new Error("Performance summary incomplete")
       }
 
-      fields.totalReturn.textContent = totalReturn
-      fields.totalExcess.textContent = totalExcess
-      fields.maxDrawdown.textContent = formatDrawdown(maxDrawdown)
-      fields.asOf.textContent = formatDate(endDate, {
+      const asOf = formatDate(endDate, {
         day: "2-digit",
         month: "short",
         year: "numeric",
       })
+      fields.totalReturn.textContent = totalReturn
+      fields.totalExcess.textContent = totalExcess
+      fields.maxDrawdown.textContent = formatDrawdown(maxDrawdown)
+      fields.asOf.textContent = asOf
       fields.asOf.setAttribute("datetime", endDate)
       if (fields.status && chart?.dataset.status !== "fallback") {
         fields.status.textContent = ""
@@ -94,7 +103,7 @@
     }).join(" ")
   }
 
-  fetch(dataEndpoint, { headers: { Accept: "application/json" } })
+  request(dataEndpoint)
     .then((response) => {
       if (!response.ok) throw new Error("Performance history unavailable")
       return response.json()
@@ -104,7 +113,7 @@
 
       const observations = data
         .filter((row) => (
-          typeof row.date === "string" &&
+          isCalendarDay(row.date) &&
           Number.isFinite(row.net_value) &&
           Number.isFinite(row.index_net_value) &&
           row.net_value > 0 &&

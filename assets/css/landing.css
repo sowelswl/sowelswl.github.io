@@ -292,6 +292,13 @@ body:not(:has(.journal-hero)) {
 .note-body li, .note-deck { line-height: 1.75; }
 .note-page .note-body p { line-height: 1.85; }
 .note-page .note-toc a { color: var(--muted); text-decoration: none; }
+.note-index-link { display: none; }
+.note-page .note-toc a[aria-current="location"] {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .25em;
+}
 .note-page .note-toc a:hover, .note-page .note-toc a:focus-visible { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
 .note-page .note-body > figure:first-child { margin-top: 0; }
 .note-page .note-body > p:not([class]), .note-body section > p, .note-body .note-lead { font-size: 1.125rem; }
@@ -378,6 +385,14 @@ body:not(:has(.journal-hero)) {
   .journal-header:not(.menu-ready), .site-header.note-site-header { flex-wrap: wrap; justify-content: center; gap: .25rem .75rem; }
   .journal-header:not(.menu-ready) nav a, .primary-nav a { padding: .25rem .5rem; }
   .journal-header.menu-ready nav { display: none; }
+  html:not(.menu-open) .note-index-link {
+    display: flex;
+    align-items: center;
+    min-height: 2.5rem;
+    padding-inline: .5rem;
+    color: var(--accent);
+    font: var(--button-sm);
+  }
   .menu-ready .menu-toggle {
     display: inline-flex;
     align-items: center;

@@ -39,6 +39,43 @@ async function settle() {
   await new Promise((resolve) => setTimeout(resolve, 0))
 }
 
+test("the summary and graph have independent deadlines and a readable fallback", async () => {
+  const page = createPage("en")
+  const chart = { dataset: {} }
+  page.elements.set("[data-performance-chart]", chart)
+  const signals = []
+  const fetch = async (url, options) => {
+    signals.push(options.signal)
+    throw new Error("timeout")
+  }
+  const AbortSignal = { timeout: ms => ({ ms }) }
+  vm.runInNewContext(source, { AbortSignal, document: page.document, fetch })
+  await settle()
+  assert.equal(signals.length, 2)
+  assert.ok(signals.every(signal => signal?.ms > 0 && signal.ms <= 15000))
+  assert.notEqual(signals[0], signals[1])
+  assert.equal(page.root.dataset.status, "fallback")
+  assert.equal(chart.dataset.status, "fallback")
+  assert.equal(page.elements.get("[data-performance-status]").hidden, false)
+})
+
+test("an invalid as-of date cannot leave partially updated metrics on screen", async () => {
+  for (const end_date of ["invalid", "2026-02-30"]) {
+    const page = createPage("zh-CN")
+    const metric = { formatted: { total: "0%", max_drawdown: "0%" } }
+    const fetch = async () => ({
+      ok: true,
+      json: async () => ({ period: { end_date }, returns: metric, excess_returns: metric, risk_metrics: metric }),
+    })
+    vm.runInNewContext(source, { document: page.document, fetch })
+    await settle()
+    assert.equal(page.root.dataset.status, "fallback")
+    for (const key of ["total-return", "total-excess", "max-drawdown", "as-of"]) {
+      assert.equal(page.elements.get(`[data-performance="${key}"]`).textContent, "—")
+    }
+  }
+})
+
 test("live summary fills all promotional metrics and localizes the Chinese date", async () => {
   const page = createPage("zh-CN")
   const fetch = async () => ({
